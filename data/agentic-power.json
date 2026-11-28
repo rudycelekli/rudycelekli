@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 69.73,
-    "high": 94.72,
-    "low": 51.72
+    "base": 69.78,
+    "high": 94.78,
+    "low": 51.75
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1265.7,
+  "engineer_weeks_at_40h": 1266.5,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 91.89,
-        "high": 124.3,
-        "low": 68.67
+        "base": 92.45,
+        "high": 125.06,
+        "low": 69.09
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 1,
@@ -418,14 +418,14 @@
       "owned_public_commits": 137,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 667,
-      "public_merged_pull_requests": 849,
-      "public_prs_with_work": 556,
+      "public_authored_pr_commits": 670,
+      "public_merged_pull_requests": 852,
+      "public_prs_with_work": 559,
       "repository_default_branch_commits": 556,
       "skilled_human_equivalent_hours": {
-        "base": 5145.81,
-        "high": 6960.98,
-        "low": 3845.37
+        "base": 5177.26,
+        "high": 7003.44,
+        "low": 3868.96
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 961,
   "owned_public_through_utc": "2026-11-28",
-  "public_accepted_merge_events": 4178,
-  "public_accepted_pull_requests": 4177,
+  "public_accepted_merge_events": 4181,
+  "public_accepted_pull_requests": 4180,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 50626.87,
-    "high": 68764.63,
-    "low": 37550.49
+    "base": 50658.32,
+    "high": 68807.09,
+    "low": 37574.08
   },
   "updated_at_utc": "2026-11-28",
   "window": {
@@ -138562,6 +138562,105 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(reading): preserve original extensions on long multilingual filenames",
       "url": "https://github.com/HKUDS/DeepTutor/pull/2780",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-13T17:12:24Z",
+      "evidence": {
+        "additions": 30,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 6,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.56,
+        "high": 14.25,
+        "low": 7.92
+      },
+      "merged_at": "2026-11-28T22:50:19Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.56,
+          "high": 14.25,
+          "low": 7.92
+        }
+      },
+      "project": "CopilotKit/OpenBot",
+      "pull_request": 1564,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Resolve a page's relative request against its base, as the browser does",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1564",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-13T09:19:15Z",
+      "evidence": {
+        "additions": 15,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 6,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.79,
+        "high": 13.22,
+        "low": 7.34
+      },
+      "merged_at": "2026-11-28T22:50:40Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 9.79,
+          "high": 13.22,
+          "low": 7.34
+        }
+      },
+      "project": "CopilotKit/OpenBot",
+      "pull_request": 1558,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Find a typed value with an apostrophe in a form-encoded save body",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1558",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-13T09:19:12Z",
+      "evidence": {
+        "additions": 43,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 6,
+        "deletions": 3,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 11.1,
+        "high": 14.99,
+        "low": 8.33
+      },
+      "merged_at": "2026-11-28T22:51:22Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 11.1,
+          "high": 14.99,
+          "low": 8.33
+        }
+      },
+      "project": "CopilotKit/OpenBot",
+      "pull_request": 1557,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Keep page-mode network capture when one recorded tab refuses the hook",
+      "url": "https://github.com/CopilotKit/OpenBot/pull/1557",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
