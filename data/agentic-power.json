@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 69.78,
-    "high": 94.78,
-    "low": 51.75
+    "base": 69.82,
+    "high": 94.83,
+    "low": 51.79
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1266.5,
+  "engineer_weeks_at_40h": 1267.3,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -366,9 +366,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 559.68,
-        "high": 756.56,
-        "low": 418.78
+        "base": 560.19,
+        "high": 757.25,
+        "low": 419.17
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -386,14 +386,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4500,
+      "public_authored_pr_commits": 4504,
       "public_merged_pull_requests": 3087,
-      "public_prs_with_work": 3259,
+      "public_prs_with_work": 3263,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34699.9,
-        "high": 46906.5,
-        "low": 25964.55
+        "base": 34731.67,
+        "high": 46949.4,
+        "low": 25988.39
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 670,
-      "public_merged_pull_requests": 852,
+      "public_merged_pull_requests": 856,
       "public_prs_with_work": 559,
       "repository_default_branch_commits": 556,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 961,
   "owned_public_through_utc": "2026-11-28",
-  "public_accepted_merge_events": 4181,
-  "public_accepted_pull_requests": 4180,
+  "public_accepted_merge_events": 4185,
+  "public_accepted_pull_requests": 4184,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 50658.32,
-    "high": 68807.09,
-    "low": 37574.08
+    "base": 50690.09,
+    "high": 68849.99,
+    "low": 37597.92
   },
   "updated_at_utc": "2026-11-28",
   "window": {
@@ -138661,6 +138661,138 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Keep page-mode network capture when one recorded tab refuses the hook",
       "url": "https://github.com/CopilotKit/OpenBot/pull/1557",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-26T14:22:59Z",
+      "evidence": {
+        "additions": 21,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.8,
+        "high": 10.53,
+        "low": 5.85
+      },
+      "merged_at": "2026-11-28T23:13:09Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.8,
+          "high": 10.53,
+          "low": 5.85
+        }
+      },
+      "project": "designfuchen/word-atlas",
+      "pull_request": 14,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(practice): draw practice words from the whole pool, not the first 60",
+      "url": "https://github.com/designfuchen/word-atlas/pull/14",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-26T14:22:45Z",
+      "evidence": {
+        "additions": 41,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.25,
+        "high": 11.14,
+        "low": 6.19
+      },
+      "merged_at": "2026-11-28T23:23:25Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.25,
+          "high": 11.14,
+          "low": 6.19
+        }
+      },
+      "project": "designfuchen/word-atlas",
+      "pull_request": 12,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(quiz): don't offer distractors that share a meaning with the answer",
+      "url": "https://github.com/designfuchen/word-atlas/pull/12",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-26T14:22:52Z",
+      "evidence": {
+        "additions": 35,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.9,
+        "high": 10.67,
+        "low": 5.93
+      },
+      "merged_at": "2026-11-28T23:23:29Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.9,
+          "high": 10.67,
+          "low": 5.93
+        }
+      },
+      "project": "designfuchen/word-atlas",
+      "pull_request": 13,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(store): retry a failed save instead of dropping it",
+      "url": "https://github.com/designfuchen/word-atlas/pull/13",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-26T14:23:08Z",
+      "evidence": {
+        "additions": 34,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.82,
+        "high": 10.56,
+        "low": 5.87
+      },
+      "merged_at": "2026-11-28T23:23:34Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.82,
+          "high": 10.56,
+          "low": 5.87
+        }
+      },
+      "project": "designfuchen/word-atlas",
+      "pull_request": 15,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(store): reject a backup with an unsupported inner progress version",
+      "url": "https://github.com/designfuchen/word-atlas/pull/15",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
