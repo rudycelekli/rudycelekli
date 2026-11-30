@@ -1436,8 +1436,11 @@ class ContributionDiscoveryTests(unittest.TestCase):
             readme.index("## Gradia · An independent AI research lab"),
             readme.index("## Repositories where I’m a top contributor"),
         )
-        for project in ("Exoverse Research", "DistillAnything", "Benchmark Anything", "Verify Anything"):
+        for project in ("Exoverse Research", "DistillAnything", "BenchmarkAnything", "VerifyAnything"):
             self.assertIn(project, readme)
+        self.assertIn("https://github.com/rudycelekli/distill-anything", readme)
+        self.assertIn("https://github.com/rudycelekli/Benchmark-Anything", readme)
+        self.assertIn("https://github.com/rudycelekli/verify-anything", readme)
         self.assertNotIn("github.com/rudycelekli/rcode", readme)
         self.assertLess(
             readme.index("## Repositories where I’m a top contributor"),

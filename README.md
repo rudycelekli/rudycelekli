@@ -46,9 +46,9 @@ One experiment shows why the independent check matters. On the same 64 held-out 
 | Project | What it does |
 |:--|:--|
 | **[Exoverse Research](https://github.com/rudycelekli/exoverse-research)** · Open source | Run a controlled AI experiment from Claude Code, Codex, or the command line. Change one variable, compare the outcomes, and share evidence another researcher can replay. [Download a release](https://github.com/rudycelekli/exoverse-research/releases/latest). |
-| **DistillAnything** · In development | Make recurring agent workflows cheaper to run. Compare an optimized workflow with its baseline on unseen cases and measure cost per independently accepted outcome. |
-| **Benchmark Anything** · In development | Turn a workflow or environment into executable benchmark tasks with explicit scoring rules and validated solutions. Test the benchmark itself before trusting the scores. |
-| **Verify Anything** · In development | Check whether a declared result actually happened. Evaluate outputs or state changes against a versioned contract and preserve the evidence behind each verdict. |
+| **[DistillAnything](https://github.com/rudycelekli/distill-anything)** · Open-source prototype | Compile recurring workflows into reusable artifacts. Run the candidate and baseline on the same inputs, verify the results, and compare cost per accepted outcome. |
+| **[BenchmarkAnything](https://github.com/rudycelekli/Benchmark-Anything)** · Private engineering preview | Turn a workflow into versioned evaluation tasks. Run agents in isolation, check the whole final state, and audit the benchmark before relying on its scores. |
+| **[VerifyAnything](https://github.com/rudycelekli/verify-anything)** · Private alpha | Check software outputs, data transformations, and filesystem changes against an independent contract. Get an accepted, rejected, or inconclusive verdict with replayable evidence. |
 
 [**Explore Gradia’s research programs →**](https://www.gradiahq.com/#programs)
 
