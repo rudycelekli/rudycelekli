@@ -5,7 +5,7 @@
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2&color=0B1220)](https://www.linkedin.com/in/rudymizrahi/)
-[![Gradia](https://img.shields.io/badge/GRADIA-AI_research_%26_implementation_lab-0B1220?style=for-the-badge&labelColor=13B8A6&color=0B1220)](https://www.gradiahq.com)
+[![Gradia](https://img.shields.io/badge/GRADIA-independent_AI_research_lab-0B1220?style=for-the-badge&labelColor=13B8A6&color=0B1220)](https://www.gradiahq.com)
 [![ORCID](https://img.shields.io/badge/ORCID-research_record-0B1220?style=for-the-badge&logo=orcid&logoColor=white&labelColor=A6CE39&color=0B1220)](https://orcid.org/0009-0000-7043-3766)
 [![Follow](https://img.shields.io/github/followers/rudycelekli?style=for-the-badge&logo=github&label=FOLLOW&labelColor=7C3AED&color=0B1220)](https://github.com/rudycelekli?tab=followers)
 
@@ -35,7 +35,24 @@
 
 I am **Rudy Mizrahi Celekli**, also known professionally as **Rudy Celekli**. I research and build long-horizon agent systems, evaluation environments, and evidence-bound execution, with a focus on evaluator robustness, deterministic replay, and causal fault isolation.
 
-The work has two connected fronts: building AI systems whose behavior can be inspected, and strengthening the open-source foundations those systems rely on.
+## Gradia · An independent AI research lab
+
+**Can an AI team do useful work and leave evidence someone else can verify?** That’s the question behind [Gradia](https://www.gradiahq.com/). We’re building [Gradia Fabric](https://www.gradiahq.com/) to coordinate agent teams under human-defined goals and permissions, replay their work, check outcomes independently, and turn verified results into better workflows.
+
+One experiment shows why the independent check matters. On the same 64 held-out answers, the training reward passed 58 and the independent checker found one correct. That result came from one experimental arm and one seed. [Inspect the experiment and published record](https://www.gradiahq.com/#evidence).
+
+### Explore the Gradia projects
+
+| Project | What it does |
+|:--|:--|
+| **[Exoverse Research](https://github.com/rudycelekli/exoverse-research)** · Open source | Run a controlled AI experiment from Claude Code, Codex, or the command line. Change one variable, compare the outcomes, and share evidence another researcher can replay. [Download a release](https://github.com/rudycelekli/exoverse-research/releases/latest). |
+| **DistillAnything** · In development | Make recurring agent workflows cheaper to run. Compare an optimized workflow with its baseline on unseen cases and measure cost per independently accepted outcome. |
+| **Benchmark Anything** · In development | Turn a workflow or environment into executable benchmark tasks with explicit scoring rules and validated solutions. Test the benchmark itself before trusting the scores. |
+| **Verify Anything** · In development | Check whether a declared result actually happened. Evaluate outputs or state changes against a versioned contract and preserve the evidence behind each verdict. |
+
+[**Explore Gradia’s research programs →**](https://www.gradiahq.com/#programs)
+
+### Open-source engineering
 
 Open source is shared infrastructure. A silent data error, a misleading evaluation, or an agent that fails without a useful trace can become someone else's production problem.
 
@@ -68,20 +85,6 @@ Each case separates the code change, original validation and limits. Upstream me
 | **Deploying AI in an enterprise** | [Gradia](https://www.gradiahq.com) and [AxiomConsulting.ai](https://axiomconsulting.ai/) |
 | **Building the Charlotte AI community** | [AI Tinkerers Charlotte](https://charlotte.aitinkerers.org/) |
 
-<!-- rcode:start -->
-## rcode
-
-<img src="./assets/rcode.svg" width="100%" alt="rcode: a coding agent for the terminal and a command center. Use your Claude or Codex plan. A receipt on every turn." />
-
-**The coding agent you can hand to anyone.** Terminal, command center, or the Claude and Codex plan you already pay for. Every turn ends with a receipt.
-
-[**github.com/rudycelekli/rcode**](https://github.com/rudycelekli/rcode) · MIT · macOS and Linux
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/rudycelekli/rcode/main/install.sh | sh
-```
-<!-- rcode:end -->
-
 <!-- top-contributor-proof:start -->
 ## Repositories where I’m a top contributor
 
@@ -109,7 +112,7 @@ curl -fsSL https://raw.githubusercontent.com/rudycelekli/rcode/main/install.sh |
 
 | System | Problem | Inspectable response | Maturity |
 |:--|:--|:--|:--|
-| **[Gradia](https://www.gradiahq.com)** | AI implementation is difficult to reproduce, inspect, and improve across long-running work. | A research and implementation lab connecting **Blocks · Factory · Verify · Workers · Intelligence**, with [AxiomConsulting.ai](https://axiomconsulting.ai/) as its forward-deployed implementation arm. | Research foundation established; broader verified-software-factory products remain in development. |
+| **[Gradia](https://www.gradiahq.com)** | Agent teams need a record that someone else can inspect and replay. | Gradia studies how teams of agents execute tasks, how independent evaluators check the work, and how verified results improve future runs. | Research and public experiments are available. Gradia Fabric is in development. |
 | **[KYA Evidence](https://github.com/rudycelekli/kya-evidence)** | Agent identity and capability claims are usually broader than their evidence. | A portable, scope-bound Know Your Agent protocol that binds the exact system, evidence, and relying-party policy. | Experimental public reference implementation and standardization path, not an adopted industry standard. |
 | **Proof stack** | Agent output can look plausible while its execution record, evaluator, or regression boundary is wrong. | [Gradia Guard](https://github.com/rudycelekli/gradia-guard) records proof-bound execution, [ProofSeal](https://github.com/rudycelekli/proofseal) retains behavioral claims, and [TestLore](https://github.com/rudycelekli/testlore) turns testing history into reusable quality intelligence. | Public source with linked code, releases, and explicit claim boundaries. |
 

@@ -1380,6 +1380,13 @@ class ContributionDiscoveryTests(unittest.TestCase):
                 }
             )
 
+        projects.append({
+            **projects[0],
+            "name": "rcode",
+            "full_name": "rudycelekli/rcode",
+            "url": "https://github.com/rudycelekli/rcode",
+            "stargazers": 100_000,
+        })
         featured = subject.select_featured_owned_projects(
             projects, "2026-10-07", limit=2
         )
@@ -1408,10 +1415,7 @@ class ContributionDiscoveryTests(unittest.TestCase):
         self.assertIn('class="frontier-row frontier-row-1"', svg)
         self.assertIn("Gradia", readme)
         self.assertIn("Three systems, one research program", readme)
-        self.assertIn("research and implementation lab", readme)
-        self.assertIn("Blocks · Factory · Verify · Workers · Intelligence", readme)
-        self.assertIn("AxiomConsulting.ai", readme)
-        self.assertIn("broader verified-software-factory products remain in development", readme)
+        self.assertIn("Gradia Fabric is in development", readme)
         self.assertIn("KYA Evidence", readme)
         self.assertIn("not an adopted industry standard", readme)
         self.assertIn("private Gradia repository evidence remains private", readme)
@@ -1420,12 +1424,21 @@ class ContributionDiscoveryTests(unittest.TestCase):
         self.assertIn("Additional Project 3", readme)
         self.assertNotIn("Additional Project 1", readme)
         self.assertNotIn("Additional Project 2", readme)
+        self.assertNotIn("rcode", readme)
+        self.assertNotIn("rcode", svg)
 
     def test_profile_leads_with_upstream_proof_and_runs_twice_hourly(self):
         readme = (subject.ROOT / "README.md").read_text()
         workflow = (
             subject.ROOT / ".github" / "workflows" / "refresh-contribution-stats.yml"
         ).read_text()
+        self.assertLess(
+            readme.index("## Gradia · An independent AI research lab"),
+            readme.index("## Repositories where I’m a top contributor"),
+        )
+        for project in ("Exoverse Research", "DistillAnything", "Benchmark Anything", "Verify Anything"):
+            self.assertIn(project, readme)
+        self.assertNotIn("github.com/rudycelekli/rcode", readme)
         self.assertLess(
             readme.index("## Repositories where I’m a top contributor"),
             readme.index("## Three systems, one research program"),

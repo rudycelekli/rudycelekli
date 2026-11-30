@@ -51,6 +51,8 @@ OWNED_PROJECT_EXCLUSIONS = {
     f"{LOGIN}/{LOGIN}".casefold(),
     f"{LOGIN}/DreamMachine".casefold(),
 }
+# Editorial choice for the profile. The contribution ledger still records this work.
+PROFILE_HIGHLIGHT_EXCLUSIONS = {f"{LOGIN}/rcode".casefold()}
 PERIOD_START = dt.datetime(2025, 1, 1, tzinfo=dt.timezone.utc)
 # GitHub search stops serving results past this cap regardless of the count it
 # reports, so a window that reaches it must be split to stay exhaustive.
@@ -1491,6 +1493,16 @@ def owned_project_portfolio_score(
     )
 
 
+def profile_highlight_repositories(
+    repositories: list[dict[str, object]],
+) -> list[dict[str, object]]:
+    return [
+        repo
+        for repo in repositories
+        if str(repo.get("full_name") or "").casefold() not in PROFILE_HIGHLIGHT_EXCLUSIONS
+    ]
+
+
 def select_featured_owned_projects(
     repositories: list[dict[str, object]],
     updated: str,
@@ -1500,7 +1512,7 @@ def select_featured_owned_projects(
     return sorted(
         [
             repo
-            for repo in repositories
+            for repo in profile_highlight_repositories(repositories)
             if str(repo.get("full_name") or "").casefold()
             != KYA_EVIDENCE_FULL_NAME.casefold()
         ],
@@ -2063,7 +2075,7 @@ def render_building_now_readme(
         "",
         "| System | Problem | Inspectable response | Maturity |",
         "|:--|:--|:--|:--|",
-        "| **[Gradia](https://www.gradiahq.com)** | AI implementation is difficult to reproduce, inspect, and improve across long-running work. | A research and implementation lab connecting **Blocks · Factory · Verify · Workers · Intelligence**, with [AxiomConsulting.ai](https://axiomconsulting.ai/) as its forward-deployed implementation arm. | Research foundation established; broader verified-software-factory products remain in development. |",
+        "| **[Gradia](https://www.gradiahq.com)** | Agent teams need a record that someone else can inspect and replay. | Gradia studies how teams of agents execute tasks, how independent evaluators check the work, and how verified results improve future runs. | Research and public experiments are available. Gradia Fabric is in development. |",
         "| **[KYA Evidence](https://github.com/rudycelekli/kya-evidence)** | Agent identity and capability claims are usually broader than their evidence. | A portable, scope-bound Know Your Agent protocol that binds the exact system, evidence, and relying-party policy. | Experimental public reference implementation and standardization path, not an adopted industry standard. |",
         "| **Proof stack** | Agent output can look plausible while its execution record, evaluator, or regression boundary is wrong. | [Gradia Guard](https://github.com/rudycelekli/gradia-guard) records proof-bound execution, [ProofSeal](https://github.com/rudycelekli/proofseal) retains behavioral claims, and [TestLore](https://github.com/rudycelekli/testlore) turns testing history into reusable quality intelligence. | Public source with linked code, releases, and explicit claim boundaries. |",
         "",
@@ -3408,7 +3420,7 @@ def main() -> int:
     write_generated(
         OWNED_SVG_FILE,
         render_owned_svg(
-            owned_repositories[:OWNED_PROJECT_DISPLAY_LIMIT],
+            profile_highlight_repositories(owned_repositories)[:OWNED_PROJECT_DISPLAY_LIMIT],
             len(owned_repositories),
             updated,
         ),
