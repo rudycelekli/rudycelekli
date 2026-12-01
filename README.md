@@ -37,18 +37,22 @@ I am **Rudy Mizrahi Celekli**, also known professionally as **Rudy Celekli**. I 
 
 ## Gradia · An independent AI research lab
 
-**Can an AI team do useful work and leave evidence someone else can verify?** That’s the question behind [Gradia](https://www.gradiahq.com/). We’re building [Gradia Fabric](https://www.gradiahq.com/) to coordinate agent teams under human-defined goals and permissions, replay their work, check outcomes independently, and turn verified results into better workflows.
+**Can we engineer new forms of intelligence and prove which changes actually help?** At [Gradia](https://www.gradiahq.com/), I’m building [Genesis](https://www.gradiahq.com/#genesis), a research system for proposing hypotheses, running controlled experiments, and carrying reproducible findings forward. [Gradia Fabric](https://www.gradiahq.com/#fabric) coordinates those experiments under human-defined goals and permissions. Independent evaluators replay the work and check the outcome.
+
+Our research asks whether targeted weight edits can repair recurring model failures, whether small models can make certain decisions directly, and whether a learned capability can run on affordable hardware. We compare each candidate with a simple baseline, test for regressions, and track total cost and human oversight. [Research doctrine](https://www.gradiahq.com/#doctrine) · [Research programs](https://www.gradiahq.com/#programs)
 
 One experiment shows why the independent check matters. On the same 64 held-out answers, the training reward passed 58 and the independent checker found one correct. That result came from one experimental arm and one seed. [Inspect the experiment and published record](https://www.gradiahq.com/#evidence).
+
+I also co-authored [Benchmark Radar](https://www.gradiahq.com/research#benchmark-radar), a search engine for AI benchmarks that links reported scores to their source and evaluation settings.
 
 ### Explore the Gradia projects
 
 | Project | What it does |
 |:--|:--|
 | **[Exoverse Research](https://github.com/rudycelekli/exoverse-research)** · Open source | Run a controlled AI experiment from Claude Code, Codex, or the command line. Change one variable, compare the outcomes, and share evidence another researcher can replay. [Download a release](https://github.com/rudycelekli/exoverse-research/releases/latest). |
-| **[DistillAnything](https://github.com/rudycelekli/distill-anything)** · Open-source prototype | Compile recurring workflows into reusable artifacts. Run the candidate and baseline on the same inputs, verify the results, and compare cost per accepted outcome. |
-| **[BenchmarkAnything](https://github.com/rudycelekli/Benchmark-Anything)** · Private engineering preview | Turn a workflow into versioned evaluation tasks. Run agents in isolation, check the whole final state, and audit the benchmark before relying on its scores. |
-| **[VerifyAnything](https://github.com/rudycelekli/verify-anything)** · Private alpha | Check software outputs, data transformations, and filesystem changes against an independent contract. Get an accepted, rejected, or inconclusive verdict with replayable evidence. |
+| **[DistillAnything](https://github.com/rudycelekli/distill-anything)** · Open source ([MIT](https://github.com/rudycelekli/distill-anything/blob/main/LICENSE)) · Prototype | Compile recurring workflows into reusable artifacts. Run the candidate and baseline on the same inputs, verify the results, and compare cost per accepted outcome. |
+| **[BenchmarkAnything](https://github.com/rudycelekli/Benchmark-Anything)** · Open source ([MIT](https://github.com/rudycelekli/Benchmark-Anything/blob/main/LICENSE)) · Engineering preview | Turn a workflow into versioned evaluation tasks. Run agents in isolation, check the whole final state, and audit the benchmark before relying on its scores. |
+| **[VerifyAnything](https://github.com/rudycelekli/verify-anything)** · Open source ([Apache-2.0](https://github.com/rudycelekli/verify-anything/blob/main/LICENSE)) · Engineering alpha | Check software outputs, data transformations, and filesystem changes against an independent contract. Get an accepted, rejected, or inconclusive verdict with replayable evidence. |
 
 [**Explore Gradia’s research programs →**](https://www.gradiahq.com/#programs)
 
@@ -112,7 +116,7 @@ Each case separates the code change, original validation and limits. Upstream me
 
 | System | Problem | Inspectable response | Maturity |
 |:--|:--|:--|:--|
-| **[Gradia](https://www.gradiahq.com)** | Agent teams need a record that someone else can inspect and replay. | Gradia studies how teams of agents execute tasks, how independent evaluators check the work, and how verified results improve future runs. | Research and public experiments are available. Gradia Fabric is in development. |
+| **[Gradia](https://www.gradiahq.com)** | Claims about new AI architectures, weight edits, and agent workflows need experiments others can reproduce. | [Genesis](https://www.gradiahq.com/#genesis) develops testable ideas. Fabric coordinates controlled experiments, and independent evaluators check outcomes. | [Papers and public experiments](https://www.gradiahq.com/research) are available. Gradia Fabric is in development. |
 | **[KYA Evidence](https://github.com/rudycelekli/kya-evidence)** | Agent identity and capability claims are usually broader than their evidence. | A portable, scope-bound Know Your Agent protocol that binds the exact system, evidence, and relying-party policy. | Experimental public reference implementation and standardization path, not an adopted industry standard. |
 | **Proof stack** | Agent output can look plausible while its execution record, evaluator, or regression boundary is wrong. | [Gradia Guard](https://github.com/rudycelekli/gradia-guard) records proof-bound execution, [ProofSeal](https://github.com/rudycelekli/proofseal) retains behavioral claims, and [TestLore](https://github.com/rudycelekli/testlore) turns testing history into reusable quality intelligence. | Public source with linked code, releases, and explicit claim boundaries. |
 
