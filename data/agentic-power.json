@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 69.5,
-    "high": 94.4,
-    "low": 51.55
+    "base": 75.47,
+    "high": 102.49,
+    "low": 55.99
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1268.3,
+  "engineer_weeks_at_40h": 1264.1,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -39,43 +39,11 @@
   },
   "model_version": "rolling-12-months-authored-work-v3",
   "modeled_human_direction_hours": {
-    "base": 730.0,
-    "high": 730.0,
-    "low": 730.0
+    "base": 670.0,
+    "high": 670.0,
+    "low": 670.0
   },
   "monthly": [
-    {
-      "agentic_power_x": {
-        "base": 2.73,
-        "high": 3.83,
-        "low": 1.91
-      },
-      "coverage_status": "complete",
-      "creation_month_proxy_prs": 0,
-      "direction_calendar_days": 31,
-      "direction_hours": 62.0,
-      "elapsed_days": 31,
-      "modeled_human_direction_hours": {
-        "base": 62.0,
-        "high": 62.0,
-        "low": 62.0
-      },
-      "month": "2025-12",
-      "owned_private_commits": 107,
-      "owned_private_coverage": "complete",
-      "owned_public_commits": 0,
-      "owned_public_coverage": "complete",
-      "partial_month": false,
-      "public_authored_pr_commits": 0,
-      "public_merged_pull_requests": 0,
-      "public_prs_with_work": 0,
-      "repository_default_branch_commits": 107,
-      "skilled_human_equivalent_hours": {
-        "base": 169.5,
-        "high": 237.3,
-        "low": 118.65
-      }
-    },
     {
       "agentic_power_x": {
         "base": 0.78,
@@ -427,12 +395,44 @@
         "high": 7048.13,
         "low": 3892.11
       }
+    },
+    {
+      "agentic_power_x": {
+        "base": null,
+        "high": null,
+        "low": null
+      },
+      "coverage_status": "partial",
+      "creation_month_proxy_prs": 0,
+      "direction_calendar_days": 1,
+      "direction_hours": 2.0,
+      "elapsed_days": 1,
+      "modeled_human_direction_hours": {
+        "base": 2.0,
+        "high": 2.0,
+        "low": 2.0
+      },
+      "month": "2026-12",
+      "owned_private_commits": 0,
+      "owned_private_coverage": "unavailable",
+      "owned_public_commits": 0,
+      "owned_public_coverage": "complete",
+      "partial_month": true,
+      "public_authored_pr_commits": 0,
+      "public_merged_pull_requests": 0,
+      "public_prs_with_work": 0,
+      "repository_default_branch_commits": 0,
+      "skilled_human_equivalent_hours": {
+        "base": 0.0,
+        "high": 0.0,
+        "low": 0.0
+      }
     }
   ],
-  "owned_private_commits": 8095,
+  "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1004,
-  "owned_public_through_utc": "2026-11-30",
+  "owned_public_through_utc": "2026-12-01",
   "public_accepted_merge_events": 4188,
   "public_accepted_pull_requests": 4187,
   "public_prs_excluded_as_reused_implementation": [
@@ -443,19 +443,19 @@
   ],
   "public_reused_commit_entries_excluded": 554,
   "repository_count": 98,
-  "repository_default_branch_non_merge_commits": 9099,
+  "repository_default_branch_non_merge_commits": 8992,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 50732.53,
-    "high": 68908.36,
-    "low": 37628.68
+    "base": 50563.03,
+    "high": 68671.06,
+    "low": 37510.03
   },
-  "updated_at_utc": "2026-11-30",
+  "updated_at_utc": "2026-12-01",
   "window": {
     "calendar_months": 12,
-    "start": "2025-12-01",
-    "through": "2026-11-30"
+    "start": "2026-01-01",
+    "through": "2026-12-01"
   },
   "work_items": [
     {
