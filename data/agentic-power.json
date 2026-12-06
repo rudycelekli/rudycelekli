@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 76.3,
-    "high": 103.63,
-    "low": 56.6
+    "base": 76.09,
+    "high": 103.35,
+    "low": 56.45
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1293.3,
+  "engineer_weeks_at_40h": 1293.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -39,9 +39,9 @@
   },
   "model_version": "rolling-12-months-authored-work-v3",
   "modeled_human_direction_hours": {
-    "base": 678.0,
-    "high": 678.0,
-    "low": 678.0
+    "base": 680.0,
+    "high": 680.0,
+    "low": 680.0
   },
   "monthly": [
     {
@@ -398,19 +398,19 @@
     },
     {
       "agentic_power_x": {
-        "base": 64.1,
-        "high": 87.63,
-        "low": 46.98
+        "base": 54.39,
+        "high": 74.34,
+        "low": 39.88
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
-      "direction_calendar_days": 5,
-      "direction_hours": 10.0,
-      "elapsed_days": 5,
+      "direction_calendar_days": 6,
+      "direction_hours": 12.0,
+      "elapsed_days": 6,
       "modeled_human_direction_hours": {
-        "base": 10.0,
-        "high": 10.0,
-        "low": 10.0
+        "base": 12.0,
+        "high": 12.0,
+        "low": 12.0
       },
       "month": "2026-12",
       "owned_private_commits": 0,
@@ -418,23 +418,23 @@
       "owned_public_commits": 438,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 55,
-      "public_merged_pull_requests": 92,
-      "public_prs_with_work": 54,
+      "public_authored_pr_commits": 57,
+      "public_merged_pull_requests": 94,
+      "public_prs_with_work": 56,
       "repository_default_branch_commits": 438,
       "skilled_human_equivalent_hours": {
-        "base": 641.0,
-        "high": 876.32,
-        "low": 469.8
+        "base": 652.69,
+        "high": 892.1,
+        "low": 478.56
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1483,
-  "owned_public_through_utc": "2026-12-05",
-  "public_accepted_merge_events": 4297,
-  "public_accepted_pull_requests": 4296,
+  "owned_public_through_utc": "2026-12-06",
+  "public_accepted_merge_events": 4299,
+  "public_accepted_pull_requests": 4298,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,15 +447,15 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51731.61,
-    "high": 70260.66,
-    "low": 38374.54
+    "base": 51743.3,
+    "high": 70276.44,
+    "low": 38383.3
   },
-  "updated_at_utc": "2026-12-05",
+  "updated_at_utc": "2026-12-06",
   "window": {
     "calendar_months": 12,
     "start": "2026-01-01",
-    "through": "2026-12-05"
+    "through": "2026-12-06"
   },
   "work_items": [
     {
@@ -142524,6 +142524,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(canvas): show the open canvas in browser tab titles",
       "url": "https://github.com/doop-design/doop/pull/796",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-01T20:37:08Z",
+      "evidence": {
+        "additions": 2,
+        "changed_files": 1,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 5.49,
+        "high": 7.41,
+        "low": 4.11
+      },
+      "merged_at": "2026-12-06T06:19:22Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 5.49,
+          "high": 7.41,
+          "low": 4.11
+        }
+      },
+      "project": "Luo-Yihang/Mundo",
+      "pull_request": 13,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Reject unsupported GPU shard counts before preparing weights",
+      "url": "https://github.com/Luo-Yihang/Mundo/pull/13",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-01T20:37:13Z",
+      "evidence": {
+        "additions": 9,
+        "changed_files": 1,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 6.2,
+        "high": 8.37,
+        "low": 4.65
+      },
+      "merged_at": "2026-12-06T06:21:18Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.2,
+          "high": 8.37,
+          "low": 4.65
+        }
+      },
+      "project": "Luo-Yihang/Mundo",
+      "pull_request": 14,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Check weight shard count before preparing a render",
+      "url": "https://github.com/Luo-Yihang/Mundo/pull/14",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
