@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.79,
-    "high": 101.58,
-    "low": 55.47
+    "base": 74.83,
+    "high": 101.64,
+    "low": 55.5
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1275.1,
+  "engineer_weeks_at_40h": 1275.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 46.73,
-        "high": 63.87,
-        "low": 34.26
+        "base": 48.89,
+        "high": 66.79,
+        "low": 35.88
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 441,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 57,
-      "public_merged_pull_requests": 95,
-      "public_prs_with_work": 56,
+      "public_authored_pr_commits": 61,
+      "public_merged_pull_requests": 99,
+      "public_prs_with_work": 60,
       "repository_default_branch_commits": 441,
       "skilled_human_equivalent_hours": {
-        "base": 654.19,
-        "high": 894.2,
-        "low": 479.61
+        "base": 684.45,
+        "high": 935.07,
+        "low": 502.31
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1486,
   "owned_public_through_utc": "2026-12-07",
-  "public_accepted_merge_events": 4227,
-  "public_accepted_pull_requests": 4226,
+  "public_accepted_merge_events": 4231,
+  "public_accepted_pull_requests": 4230,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51004.06,
-    "high": 69278.48,
-    "low": 37828.77
+    "base": 51034.32,
+    "high": 69319.35,
+    "low": 37851.47
   },
   "updated_at_utc": "2026-12-07",
   "window": {
@@ -140184,6 +140184,138 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(imports): skip Inspector NotAvailable fixed versions",
       "url": "https://github.com/openai/codex-security/pull/2638",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T04:38:10Z",
+      "evidence": {
+        "additions": 21,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 7.26,
+        "high": 9.8,
+        "low": 5.45
+      },
+      "merged_at": "2026-12-07T08:49:43Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.26,
+          "high": 9.8,
+          "low": 5.45
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3088,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(release): stop polling incomplete GitHub job listings",
+      "url": "https://github.com/openai/codex-security/pull/3088",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-07T04:39:20Z",
+      "evidence": {
+        "additions": 21,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 6.4,
+        "high": 8.65,
+        "low": 4.8
+      },
+      "merged_at": "2026-12-07T08:50:16Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.4,
+          "high": 8.65,
+          "low": 4.8
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3092,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ci): distinguish TODO tests from skips in JUnit comparisons",
+      "url": "https://github.com/openai/codex-security/pull/3092",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-07T04:38:01Z",
+      "evidence": {
+        "additions": 15,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 11,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 8.84,
+        "high": 11.94,
+        "low": 6.63
+      },
+      "merged_at": "2026-12-07T08:50:45Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.84,
+          "high": 11.94,
+          "low": 6.63
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3086,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ci): check Markdown in the security policy and examples index",
+      "url": "https://github.com/openai/codex-security/pull/3086",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T04:39:25Z",
+      "evidence": {
+        "additions": 16,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 5,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 7.76,
+        "high": 10.48,
+        "low": 5.82
+      },
+      "merged_at": "2026-12-07T08:58:22Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.76,
+          "high": 10.48,
+          "low": 5.82
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3093,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(reports): label retained findings from stopped scans as partial",
+      "url": "https://github.com/openai/codex-security/pull/3093",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
