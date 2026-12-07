@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.95,
-    "high": 101.81,
-    "low": 55.59
+    "base": 74.97,
+    "high": 101.83,
+    "low": 55.6
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1277.9,
+  "engineer_weeks_at_40h": 1278.2,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 53.85,
-        "high": 73.49,
-        "low": 39.6
+        "base": 54.54,
+        "high": 74.42,
+        "low": 40.12
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 441,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 69,
-      "public_merged_pull_requests": 108,
-      "public_prs_with_work": 68,
+      "public_authored_pr_commits": 70,
+      "public_merged_pull_requests": 109,
+      "public_prs_with_work": 69,
       "repository_default_branch_commits": 441,
       "skilled_human_equivalent_hours": {
-        "base": 753.92,
-        "high": 1028.85,
-        "low": 554.4
+        "base": 763.62,
+        "high": 1041.95,
+        "low": 561.67
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1486,
   "owned_public_through_utc": "2026-12-07",
-  "public_accepted_merge_events": 4240,
-  "public_accepted_pull_requests": 4239,
+  "public_accepted_merge_events": 4241,
+  "public_accepted_pull_requests": 4240,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51117.76,
-    "high": 69431.99,
-    "low": 37914.04
+    "base": 51127.46,
+    "high": 69445.09,
+    "low": 37921.31
   },
   "updated_at_utc": "2026-12-07",
   "window": {
@@ -140613,6 +140613,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(ci): balance equally timed test shards by file count",
       "url": "https://github.com/openai/codex-security/pull/3082",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-04T04:38:08Z",
+      "evidence": {
+        "additions": 99,
+        "changed_files": 2,
+        "comments": 4,
+        "commits": 3,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.7,
+        "high": 13.1,
+        "low": 7.27
+      },
+      "merged_at": "2026-12-07T09:58:50Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.7,
+          "high": 13.1,
+          "low": 7.27
+        }
+      },
+      "project": "unslothai/unsloth",
+      "pull_request": 21321,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "DecisionTrainer: keep ordinal loss stable across microbatches",
+      "url": "https://github.com/unslothai/unsloth/pull/21321",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
