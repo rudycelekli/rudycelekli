@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.07,
-    "high": 101.96,
-    "low": 55.68
+    "base": 74.97,
+    "high": 101.83,
+    "low": 55.61
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1283.7,
+  "engineer_weeks_at_40h": 1282.0,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -366,9 +366,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 91.81,
-        "high": 124.22,
-        "low": 68.59
+        "base": 90.43,
+        "high": 122.35,
+        "low": 67.55
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 1,
@@ -386,21 +386,21 @@
       "owned_public_commits": 221,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 690,
-      "public_merged_pull_requests": 858,
-      "public_prs_with_work": 598,
+      "public_authored_pr_commits": 678,
+      "public_merged_pull_requests": 848,
+      "public_prs_with_work": 588,
       "repository_default_branch_commits": 640,
       "skilled_human_equivalent_hours": {
-        "base": 5508.81,
-        "high": 7453.14,
-        "low": 4115.54
+        "base": 5425.53,
+        "high": 7340.71,
+        "low": 4053.08
       }
     },
     {
       "agentic_power_x": {
-        "base": 60.38,
-        "high": 82.22,
-        "low": 44.59
+        "base": 61.49,
+        "high": 83.71,
+        "low": 45.42
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 88,
-      "public_merged_pull_requests": 129,
-      "public_prs_with_work": 87,
+      "public_authored_pr_commits": 89,
+      "public_merged_pull_requests": 130,
+      "public_prs_with_work": 88,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 966.13,
-        "high": 1315.45,
-        "low": 713.47
+        "base": 983.87,
+        "high": 1339.4,
+        "low": 726.78
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-08",
-  "public_accepted_merge_events": 4261,
-  "public_accepted_pull_requests": 4260,
+  "public_accepted_merge_events": 4252,
+  "public_accepted_pull_requests": 4251,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51346.58,
-    "high": 69741.02,
-    "low": 38085.56
+    "base": 51281.04,
+    "high": 69652.54,
+    "low": 38036.41
   },
   "updated_at_utc": "2026-12-08",
   "window": {
@@ -111535,39 +111535,6 @@
       "acceptance_basis": "merged pull request",
       "accepted": true,
       "category": "software_engineering",
-      "created_at": "2026-11-02T16:24:00Z",
-      "evidence": {
-        "additions": 468,
-        "changed_files": 5,
-        "comments": 3,
-        "commits": 7,
-        "deletions": 46,
-        "reviews": 1
-      },
-      "heh": {
-        "base": 19.45,
-        "high": 26.26,
-        "low": 14.59
-      },
-      "merged_at": "2026-11-04T06:33:07Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 19.45,
-          "high": 26.26,
-          "low": 14.59
-        }
-      },
-      "project": "thedotmack/claude-mem",
-      "pull_request": 5296,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "fix(adoption): preserve actual checkout paths before remapping memories",
-      "url": "https://github.com/thedotmack/claude-mem/pull/5296",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
       "created_at": "2026-10-23T22:51:49Z",
       "evidence": {
         "additions": 11,
@@ -122056,39 +122023,6 @@
       "acceptance_basis": "merged pull request",
       "accepted": true,
       "category": "software_engineering",
-      "created_at": "2026-11-09T20:37:19Z",
-      "evidence": {
-        "additions": 2,
-        "changed_files": 2,
-        "comments": 0,
-        "commits": 1,
-        "deletions": 0,
-        "reviews": 0
-      },
-      "heh": {
-        "base": 5.84,
-        "high": 7.88,
-        "low": 4.38
-      },
-      "merged_at": "2026-11-12T14:36:14Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 5.84,
-          "high": 7.88,
-          "low": 4.38
-        }
-      },
-      "project": "facebookresearch/swe-sweep",
-      "pull_request": 62,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "fix(cli): pass Harbor --yes from sweep eval",
-      "url": "https://github.com/facebookresearch/swe-sweep/pull/62",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
       "created_at": "2026-10-30T05:27:09Z",
       "evidence": {
         "additions": 75,
@@ -122215,39 +122149,6 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(grader): preserve literal JSON escapes on Python 3.13",
       "url": "https://github.com/facebookresearch/swe-sweep/pull/21",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-09T20:33:57Z",
-      "evidence": {
-        "additions": 89,
-        "changed_files": 2,
-        "comments": 0,
-        "commits": 1,
-        "deletions": 3,
-        "reviews": 0
-      },
-      "heh": {
-        "base": 9.52,
-        "high": 12.85,
-        "low": 7.14
-      },
-      "merged_at": "2026-11-12T14:37:10Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 9.52,
-          "high": 12.85,
-          "low": 7.14
-        }
-      },
-      "project": "facebookresearch/swe-sweep",
-      "pull_request": 58,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "fix(scoring): count grader crashes that omit the trial fields",
-      "url": "https://github.com/facebookresearch/swe-sweep/pull/58",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
@@ -122457,39 +122358,6 @@
       "acceptance_basis": "merged pull request",
       "accepted": true,
       "category": "software_engineering",
-      "created_at": "2026-11-11T23:03:04Z",
-      "evidence": {
-        "additions": 5,
-        "changed_files": 1,
-        "comments": 6,
-        "commits": 1,
-        "deletions": 5,
-        "reviews": 1
-      },
-      "heh": {
-        "base": 6.27,
-        "high": 8.47,
-        "low": 4.7
-      },
-      "merged_at": "2026-11-12T22:18:44Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 6.27,
-          "high": 8.47,
-          "low": 4.7
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2797,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] noisy-blackbox-optimization: drop the reward values from the policy and failure rules",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2797",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
       "created_at": "2026-10-03T04:25:10Z",
       "evidence": {
         "additions": 95,
@@ -122517,72 +122385,6 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "[TASK FIX] noisy-blackbox-optimization: support annotated dataclass solvers",
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2112",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T22:58:40Z",
-      "evidence": {
-        "additions": 20,
-        "changed_files": 1,
-        "comments": 6,
-        "commits": 1,
-        "deletions": 6,
-        "reviews": 0
-      },
-      "heh": {
-        "base": 7.14,
-        "high": 9.65,
-        "low": 5.36
-      },
-      "merged_at": "2026-11-12T22:20:06Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 7.14,
-          "high": 9.65,
-          "low": 5.36
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2788,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] energy-routing: stop requiring an undisclosed order between the two experiments",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2788",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T22:56:23Z",
-      "evidence": {
-        "additions": 98,
-        "changed_files": 1,
-        "comments": 8,
-        "commits": 1,
-        "deletions": 1,
-        "reviews": 0
-      },
-      "heh": {
-        "base": 9.33,
-        "high": 12.59,
-        "low": 7.0
-      },
-      "merged_at": "2026-11-12T22:20:11Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 9.33,
-          "high": 12.59,
-          "low": 7.0
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2783,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] certified-sparse-regression: size the verifier pool by the container CPU quota",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2783",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
@@ -123111,39 +122913,6 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "[TASK FIX] duan-thesis: allow PDF extraction tooling",
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2024",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T23:05:47Z",
-      "evidence": {
-        "additions": 7,
-        "changed_files": 1,
-        "comments": 10,
-        "commits": 1,
-        "deletions": 1,
-        "reviews": 1
-      },
-      "heh": {
-        "base": 6.12,
-        "high": 8.27,
-        "low": 4.59
-      },
-      "merged_at": "2026-11-13T00:22:26Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 6.12,
-          "high": 8.27,
-          "low": 4.59
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2802,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] geometric-pharmacophore-alignment: describe the reference solution the rubric grades",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2802",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
@@ -123687,39 +123456,6 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(foraging-cognitive-model): load valid dataclass models",
       "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2040",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T23:02:05Z",
-      "evidence": {
-        "additions": 1,
-        "changed_files": 1,
-        "comments": 8,
-        "commits": 1,
-        "deletions": 1,
-        "reviews": 1
-      },
-      "heh": {
-        "base": 5.49,
-        "high": 7.41,
-        "low": 4.11
-      },
-      "merged_at": "2026-11-13T00:46:31Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 5.49,
-          "high": 7.41,
-          "low": 4.11
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2795,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] tumor-immune-interface: state the two acceptance parts as requirements",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2795",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
@@ -129137,39 +128873,6 @@
     {
       "acceptance_basis": "merged pull request",
       "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T23:04:51Z",
-      "evidence": {
-        "additions": 9,
-        "changed_files": 1,
-        "comments": 8,
-        "commits": 1,
-        "deletions": 9,
-        "reviews": 2
-      },
-      "heh": {
-        "base": 6.76,
-        "high": 9.12,
-        "low": 5.07
-      },
-      "merged_at": "2026-11-17T03:42:56Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 6.76,
-          "high": 9.12,
-          "low": 5.07
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2800,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] cell-lineage-reconstruction: state the F1 and error bars as requirements",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2800",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
       "category": "reliability_and_qe",
       "created_at": "2026-09-30T02:07:33Z",
       "evidence": {
@@ -129297,39 +129000,6 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(egress): match domain targets written with a trailing root dot",
       "url": "https://github.com/opensandbox-group/OpenSandbox/pull/2810",
-      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
-    },
-    {
-      "acceptance_basis": "merged pull request",
-      "accepted": true,
-      "category": "software_engineering",
-      "created_at": "2026-11-11T22:56:50Z",
-      "evidence": {
-        "additions": 21,
-        "changed_files": 2,
-        "comments": 10,
-        "commits": 1,
-        "deletions": 2,
-        "reviews": 2
-      },
-      "heh": {
-        "base": 7.36,
-        "high": 9.93,
-        "low": 5.52
-      },
-      "merged_at": "2026-11-17T13:04:57Z",
-      "monthly_heh_allocation": {
-        "2026-11": {
-          "base": 7.36,
-          "high": 9.93,
-          "low": 5.52
-        }
-      },
-      "project": "harbor-framework/terminal-bench-science",
-      "pull_request": 2784,
-      "reused_implementation_commit_entries_excluded": 0,
-      "title": "[TASK FIX] hysteretic-aquifer-control: cap verifier threads before any numerical work",
-      "url": "https://github.com/harbor-framework/terminal-bench-science/pull/2784",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
@@ -141306,6 +140976,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "ci: use the SDK test profile for TypeScript test helpers",
       "url": "https://github.com/openai/codex-security/pull/3126",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T14:21:16Z",
+      "evidence": {
+        "additions": 85,
+        "changed_files": 5,
+        "comments": 8,
+        "commits": 13,
+        "deletions": 64,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 17.74,
+        "high": 23.95,
+        "low": 13.31
+      },
+      "merged_at": "2026-12-08T15:47:15Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 17.74,
+          "high": 23.95,
+          "low": 13.31
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3130,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(logs): exclude earlier conversation turns from scan logs and feedback",
+      "url": "https://github.com/openai/codex-security/pull/3130",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
