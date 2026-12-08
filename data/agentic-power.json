@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.75,
-    "high": 101.53,
-    "low": 55.44
+    "base": 74.76,
+    "high": 101.55,
+    "low": 55.45
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1278.2,
+  "engineer_weeks_at_40h": 1278.5,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 550.11,
-        "high": 743.64,
-        "low": 411.61
+        "base": 550.26,
+        "high": 743.84,
+        "low": 411.72
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4421,
+      "public_authored_pr_commits": 4422,
       "public_merged_pull_requests": 3032,
-      "public_prs_with_work": 3202,
+      "public_prs_with_work": 3203,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34106.59,
-        "high": 46105.48,
-        "low": 25519.57
+        "base": 34116.09,
+        "high": 46118.31,
+        "low": 25526.69
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 70,
-      "public_merged_pull_requests": 109,
+      "public_merged_pull_requests": 110,
       "public_prs_with_work": 69,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-08",
-  "public_accepted_merge_events": 4241,
-  "public_accepted_pull_requests": 4240,
+  "public_accepted_merge_events": 4242,
+  "public_accepted_pull_requests": 4241,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51129.46,
-    "high": 69447.89,
-    "low": 37922.71
+    "base": 51138.96,
+    "high": 69460.72,
+    "low": 37929.83
   },
   "updated_at_utc": "2026-12-08",
   "window": {
@@ -140646,6 +140646,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "DecisionTrainer: keep ordinal loss stable across microbatches",
       "url": "https://github.com/unslothai/unsloth/pull/21321",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-23T04:22:27Z",
+      "evidence": {
+        "additions": 20,
+        "changed_files": 1,
+        "comments": 0,
+        "commits": 4,
+        "deletions": 29,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.5,
+        "high": 12.83,
+        "low": 7.12
+      },
+      "merged_at": "2026-12-08T07:38:00Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 9.5,
+          "high": 12.83,
+          "low": 7.12
+        }
+      },
+      "project": "open-compass/VLMEvalKit",
+      "pull_request": 1791,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(gsm8k-v): extract numbers written with thousands separators",
+      "url": "https://github.com/open-compass/VLMEvalKit/pull/1791",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
