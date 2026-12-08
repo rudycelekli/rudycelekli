@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.09,
-    "high": 102.0,
-    "low": 55.7
+    "base": 75.14,
+    "high": 102.06,
+    "low": 55.74
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1284.1,
+  "engineer_weeks_at_40h": 1285.0,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 61.49,
-        "high": 83.71,
-        "low": 45.42
+        "base": 63.64,
+        "high": 86.61,
+        "low": 47.03
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 89,
-      "public_merged_pull_requests": 130,
-      "public_prs_with_work": 88,
+      "public_authored_pr_commits": 93,
+      "public_merged_pull_requests": 134,
+      "public_prs_with_work": 92,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 983.87,
-        "high": 1339.4,
-        "low": 726.78
+        "base": 1018.24,
+        "high": 1385.79,
+        "low": 752.55
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-08",
-  "public_accepted_merge_events": 4262,
-  "public_accepted_pull_requests": 4261,
+  "public_accepted_merge_events": 4266,
+  "public_accepted_pull_requests": 4265,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51364.32,
-    "high": 69764.97,
-    "low": 38098.87
+    "base": 51398.69,
+    "high": 69811.36,
+    "low": 38124.64
   },
   "updated_at_utc": "2026-12-08",
   "window": {
@@ -141339,6 +141339,138 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(logs): exclude earlier conversation turns from scan logs and feedback",
       "url": "https://github.com/openai/codex-security/pull/3130",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T20:37:03Z",
+      "evidence": {
+        "additions": 49,
+        "changed_files": 1,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.13,
+        "high": 10.97,
+        "low": 6.09
+      },
+      "merged_at": "2026-12-08T21:45:30Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.13,
+          "high": 10.97,
+          "low": 6.09
+        }
+      },
+      "project": "erkamyaman/sleepytoken",
+      "pull_request": 32,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Keep Markdown fenced code out of extracted ideas",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/32",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T20:36:43Z",
+      "evidence": {
+        "additions": 24,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.93,
+        "high": 10.71,
+        "low": 5.95
+      },
+      "merged_at": "2026-12-08T21:45:55Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.93,
+          "high": 10.71,
+          "low": 5.95
+        }
+      },
+      "project": "erkamyaman/sleepytoken",
+      "pull_request": 29,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Reject run durations that exceed the supported range",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/29",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T20:36:59Z",
+      "evidence": {
+        "additions": 122,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.54,
+        "high": 14.23,
+        "low": 7.91
+      },
+      "merged_at": "2026-12-08T21:46:07Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 10.54,
+          "high": 14.23,
+          "low": 7.91
+        }
+      },
+      "project": "erkamyaman/sleepytoken",
+      "pull_request": 31,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Discover Obsidian vaults from the local registry",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/31",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T20:36:54Z",
+      "evidence": {
+        "additions": 34,
+        "changed_files": 1,
+        "comments": 2,
+        "commits": 1,
+        "deletions": 8,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.77,
+        "high": 10.48,
+        "low": 5.82
+      },
+      "merged_at": "2026-12-08T21:46:21Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.77,
+          "high": 10.48,
+          "low": 5.82
+        }
+      },
+      "project": "erkamyaman/sleepytoken",
+      "pull_request": 30,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Keep the requested wake time across daylight saving changes",
+      "url": "https://github.com/erkamyaman/sleepytoken/pull/30",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
