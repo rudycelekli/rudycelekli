@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.94,
-    "high": 101.79,
-    "low": 55.58
+    "base": 74.95,
+    "high": 101.8,
+    "low": 55.59
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1281.5,
+  "engineer_weeks_at_40h": 1281.7,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 550.26,
-        "high": 743.84,
-        "low": 411.72
+        "base": 550.37,
+        "high": 744.0,
+        "low": 411.81
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4422,
+      "public_authored_pr_commits": 4423,
       "public_merged_pull_requests": 3032,
-      "public_prs_with_work": 3203,
+      "public_prs_with_work": 3204,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34116.09,
-        "high": 46118.31,
-        "low": 25526.69
+        "base": 34123.2,
+        "high": 46127.91,
+        "low": 25532.02
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 82,
-      "public_merged_pull_requests": 122,
+      "public_merged_pull_requests": 123,
       "public_prs_with_work": 81,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-08",
-  "public_accepted_merge_events": 4254,
-  "public_accepted_pull_requests": 4253,
+  "public_accepted_merge_events": 4255,
+  "public_accepted_pull_requests": 4254,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51259.31,
-    "high": 69623.21,
-    "low": 38020.11
+    "base": 51266.42,
+    "high": 69632.81,
+    "low": 38025.44
   },
   "updated_at_utc": "2026-12-08",
   "window": {
@@ -141075,6 +141075,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(logs): skip unrelated damaged archive headers during scan lookup",
       "url": "https://github.com/openai/codex-security/pull/3131",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-26T14:22:38Z",
+      "evidence": {
+        "additions": 17,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.11,
+        "high": 9.6,
+        "low": 5.33
+      },
+      "merged_at": "2026-12-08T11:14:51Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.11,
+          "high": 9.6,
+          "low": 5.33
+        }
+      },
+      "project": "designfuchen/word-atlas",
+      "pull_request": 11,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(store): drop restored sessions missing newIds/reviewIds/started",
+      "url": "https://github.com/designfuchen/word-atlas/pull/11",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
