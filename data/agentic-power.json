@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.98,
-    "high": 101.84,
-    "low": 55.62
+    "base": 75.04,
+    "high": 101.92,
+    "low": 55.66
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1285.9,
+  "engineer_weeks_at_40h": 1286.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 57.32,
-        "high": 78.01,
-        "low": 42.37
+        "base": 59.43,
+        "high": 80.86,
+        "low": 43.96
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 94,
-      "public_merged_pull_requests": 135,
-      "public_prs_with_work": 93,
+      "public_authored_pr_commits": 99,
+      "public_merged_pull_requests": 140,
+      "public_prs_with_work": 98,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1031.81,
-        "high": 1404.1,
-        "low": 762.72
+        "base": 1069.81,
+        "high": 1455.4,
+        "low": 791.22
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-09",
-  "public_accepted_merge_events": 4269,
-  "public_accepted_pull_requests": 4268,
+  "public_accepted_merge_events": 4274,
+  "public_accepted_pull_requests": 4273,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51436.82,
-    "high": 69862.83,
-    "low": 38153.22
+    "base": 51474.82,
+    "high": 69914.13,
+    "low": 38181.72
   },
   "updated_at_utc": "2026-12-09",
   "window": {
@@ -141570,6 +141570,171 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Studio: remember collapsed sidebar sections and project folders",
       "url": "https://github.com/unslothai/unsloth/pull/21320",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T16:50:34Z",
+      "evidence": {
+        "additions": 65,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 8,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.39,
+        "high": 12.68,
+        "low": 7.05
+      },
+      "merged_at": "2026-12-09T08:28:08Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.39,
+          "high": 12.68,
+          "low": 7.05
+        }
+      },
+      "project": "ArnasDon/wacrm",
+      "pull_request": 801,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Advance inbox history past messages with tied timestamps",
+      "url": "https://github.com/ArnasDon/wacrm/pull/801",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T16:50:26Z",
+      "evidence": {
+        "additions": 14,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.94,
+        "high": 9.37,
+        "low": 5.21
+      },
+      "merged_at": "2026-12-09T08:28:17Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.94,
+          "high": 9.37,
+          "low": 5.21
+        }
+      },
+      "project": "ArnasDon/wacrm",
+      "pull_request": 800,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Clamp positive fractional API page limits to one row",
+      "url": "https://github.com/ArnasDon/wacrm/pull/800",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T16:50:21Z",
+      "evidence": {
+        "additions": 7,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.47,
+        "high": 8.74,
+        "low": 4.85
+      },
+      "merged_at": "2026-12-09T08:28:25Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.47,
+          "high": 8.74,
+          "low": 4.85
+        }
+      },
+      "project": "ArnasDon/wacrm",
+      "pull_request": 799,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Preserve combining marks in contact searches",
+      "url": "https://github.com/ArnasDon/wacrm/pull/799",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T16:50:15Z",
+      "evidence": {
+        "additions": 43,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.29,
+        "high": 11.18,
+        "low": 6.21
+      },
+      "merged_at": "2026-12-09T08:28:32Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.29,
+          "high": 11.18,
+          "low": 6.21
+        }
+      },
+      "project": "ArnasDon/wacrm",
+      "pull_request": 798,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Count unread notification transitions instead of read-row updates",
+      "url": "https://github.com/ArnasDon/wacrm/pull/798",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T04:52:33Z",
+      "evidence": {
+        "additions": 13,
+        "changed_files": 1,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 8,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.91,
+        "high": 9.33,
+        "low": 5.18
+      },
+      "merged_at": "2026-12-09T08:28:44Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.91,
+          "high": 9.33,
+          "low": 5.18
+        }
+      },
+      "project": "ArnasDon/wacrm",
+      "pull_request": 789,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Document how to recover a WhatsApp registration warning",
+      "url": "https://github.com/ArnasDon/wacrm/pull/789",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
