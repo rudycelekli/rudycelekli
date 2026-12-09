@@ -1,7 +1,7 @@
 {
   "agentic_power_x": {
-    "base": 75.42,
-    "high": 102.43,
+    "base": 75.43,
+    "high": 102.45,
     "low": 55.95
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1293.4,
+  "engineer_weeks_at_40h": 1293.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 550.77,
-        "high": 744.53,
-        "low": 412.1
+        "base": 550.89,
+        "high": 744.69,
+        "low": 412.19
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4426,
+      "public_authored_pr_commits": 4427,
       "public_merged_pull_requests": 3034,
-      "public_prs_with_work": 3206,
+      "public_prs_with_work": 3207,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34147.76,
-        "high": 46161.07,
-        "low": 25550.43
+        "base": 34155.15,
+        "high": 46171.05,
+        "low": 25555.97
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 121,
-      "public_merged_pull_requests": 162,
+      "public_merged_pull_requests": 163,
       "public_prs_with_work": 120,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-09",
-  "public_accepted_merge_events": 4296,
-  "public_accepted_pull_requests": 4295,
+  "public_accepted_merge_events": 4297,
+  "public_accepted_pull_requests": 4296,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51737.0,
-    "high": 70268.1,
-    "low": 38378.36
+    "base": 51744.39,
+    "high": 70278.08,
+    "low": 38383.9
   },
   "updated_at_utc": "2026-12-09",
   "window": {
@@ -142461,6 +142461,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(package): preserve the previous hosted bundle when compression fails",
       "url": "https://github.com/openai/codex-security/pull/3190",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-21T07:47:14Z",
+      "evidence": {
+        "additions": 5,
+        "changed_files": 4,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 6,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.39,
+        "high": 9.98,
+        "low": 5.54
+      },
+      "merged_at": "2026-12-09T23:16:08Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.39,
+          "high": 9.98,
+          "low": 5.54
+        }
+      },
+      "project": "reacher-z/HarnessBench",
+      "pull_request": 21,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(packaging): require Python 3.11 to match ClawBench dependency",
+      "url": "https://github.com/reacher-z/HarnessBench/pull/21",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
