@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 74.93,
-    "high": 101.77,
-    "low": 55.58
+    "base": 74.96,
+    "high": 101.81,
+    "low": 55.6
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1285.0,
+  "engineer_weeks_at_40h": 1285.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 550.37,
-        "high": 744.0,
-        "low": 411.81
+        "base": 550.77,
+        "high": 744.53,
+        "low": 412.1
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4423,
-      "public_merged_pull_requests": 3032,
-      "public_prs_with_work": 3204,
+      "public_authored_pr_commits": 4426,
+      "public_merged_pull_requests": 3034,
+      "public_prs_with_work": 3206,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34123.2,
-        "high": 46127.91,
-        "low": 25532.02
+        "base": 34147.76,
+        "high": 46161.07,
+        "low": 25550.43
       }
     },
     {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-09",
-  "public_accepted_merge_events": 4266,
-  "public_accepted_pull_requests": 4265,
+  "public_accepted_merge_events": 4268,
+  "public_accepted_pull_requests": 4267,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51398.69,
-    "high": 69811.36,
-    "low": 38124.64
+    "base": 51423.25,
+    "high": 69844.52,
+    "low": 38143.05
   },
   "updated_at_utc": "2026-12-09",
   "window": {
@@ -52793,6 +52793,39 @@
       "acceptance_basis": "merged pull request",
       "accepted": true,
       "category": "software_engineering",
+      "created_at": "2026-10-10T03:49:31Z",
+      "evidence": {
+        "additions": 133,
+        "changed_files": 2,
+        "comments": 2,
+        "commits": 1,
+        "deletions": 25,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.86,
+        "high": 14.66,
+        "low": 8.14
+      },
+      "merged_at": "2026-10-12T17:07:54Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 10.86,
+          "high": 14.66,
+          "low": 8.14
+        }
+      },
+      "project": "debpalash/OpenGTM",
+      "pull_request": 71,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(workbook): migrate all matching legacy leads",
+      "url": "https://github.com/debpalash/OpenGTM/pull/71",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
       "created_at": "2026-10-12T16:43:40Z",
       "evidence": {
         "additions": 35,
@@ -52891,6 +52924,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(policy): require metering for explicit envelope ceilings",
       "url": "https://github.com/ruvnet/ruflo/pull/3503",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T15:48:38Z",
+      "evidence": {
+        "additions": 276,
+        "changed_files": 3,
+        "comments": 2,
+        "commits": 2,
+        "deletions": 13,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 13.7,
+        "high": 18.5,
+        "low": 10.27
+      },
+      "merged_at": "2026-10-12T18:26:46Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 13.7,
+          "high": 18.5,
+          "low": 10.27
+        }
+      },
+      "project": "debpalash/OpenGTM",
+      "pull_request": 74,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(workbook): refresh only the stale cells in each row",
+      "url": "https://github.com/debpalash/OpenGTM/pull/74",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     },
     {
