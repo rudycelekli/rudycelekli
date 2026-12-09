@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.21,
-    "high": 102.15,
-    "low": 55.79
+    "base": 75.32,
+    "high": 102.3,
+    "low": 55.87
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1289.8,
+  "engineer_weeks_at_40h": 1291.8,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 65.91,
-        "high": 89.6,
-        "low": 48.81
+        "base": 70.37,
+        "high": 95.62,
+        "low": 52.16
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 109,
-      "public_merged_pull_requests": 150,
-      "public_prs_with_work": 108,
+      "public_authored_pr_commits": 115,
+      "public_merged_pull_requests": 156,
+      "public_prs_with_work": 114,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1186.39,
-        "high": 1612.79,
-        "low": 878.65
+        "base": 1266.71,
+        "high": 1721.23,
+        "low": 938.89
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-09",
-  "public_accepted_merge_events": 4284,
-  "public_accepted_pull_requests": 4283,
+  "public_accepted_merge_events": 4290,
+  "public_accepted_pull_requests": 4289,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51591.4,
-    "high": 70071.52,
-    "low": 38269.15
+    "base": 51671.72,
+    "high": 70179.96,
+    "low": 38329.39
   },
   "updated_at_utc": "2026-12-09",
   "window": {
@@ -142065,6 +142065,204 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "perf(cli): bound completed-scan lookup for explicit latest IDs",
       "url": "https://github.com/openai/codex-security/pull/3180",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T15:42:56Z",
+      "evidence": {
+        "additions": 29,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 9,
+        "deletions": 10,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 12.36,
+        "high": 16.69,
+        "low": 9.27
+      },
+      "merged_at": "2026-12-09T13:40:31Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 12.36,
+          "high": 16.69,
+          "low": 9.27
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3177,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(imports): retain ArmorCode links when the scanner URL is blank",
+      "url": "https://github.com/openai/codex-security/pull/3177",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T04:37:46Z",
+      "evidence": {
+        "additions": 67,
+        "changed_files": 4,
+        "comments": 11,
+        "commits": 11,
+        "deletions": 24,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 15.19,
+        "high": 20.51,
+        "low": 11.39
+      },
+      "merged_at": "2026-12-09T13:54:37Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 15.19,
+          "high": 20.51,
+          "low": 11.39
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3083,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(reports): group Deep Scan findings by canonical candidate ID",
+      "url": "https://github.com/openai/codex-security/pull/3083",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-07T04:39:30Z",
+      "evidence": {
+        "additions": 26,
+        "changed_files": 3,
+        "comments": 6,
+        "commits": 7,
+        "deletions": 7,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 11.14,
+        "high": 15.03,
+        "low": 8.35
+      },
+      "merged_at": "2026-12-09T13:55:24Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.14,
+          "high": 15.03,
+          "low": 8.35
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3094,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sarif): preserve canonical candidate IDs in results",
+      "url": "https://github.com/openai/codex-security/pull/3094",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T18:18:20Z",
+      "evidence": {
+        "additions": 14,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.94,
+        "high": 9.37,
+        "low": 5.21
+      },
+      "merged_at": "2026-12-09T13:55:31Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.94,
+          "high": 9.37,
+          "low": 5.21
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3187,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(export): retain source line ranges in ServiceNow AVIT details",
+      "url": "https://github.com/openai/codex-security/pull/3187",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-08T18:18:14Z",
+      "evidence": {
+        "additions": 12,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.11,
+        "high": 9.6,
+        "low": 5.33
+      },
+      "merged_at": "2026-12-09T13:55:48Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.11,
+          "high": 9.6,
+          "low": 5.33
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3186,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(explorer): remove interactive semantics from downloaded SVGs",
+      "url": "https://github.com/openai/codex-security/pull/3186",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-07T14:21:05Z",
+      "evidence": {
+        "additions": 336,
+        "changed_files": 4,
+        "comments": 11,
+        "commits": 12,
+        "deletions": 1122,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 27.58,
+        "high": 37.24,
+        "low": 20.69
+      },
+      "merged_at": "2026-12-09T13:56:01Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 27.58,
+          "high": 37.24,
+          "low": 20.69
+        }
+      },
+      "project": "openai/codex-security",
+      "pull_request": 3128,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "test(ci): rebalance SDK shards from recent three-platform runs",
+      "url": "https://github.com/openai/codex-security/pull/3128",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
