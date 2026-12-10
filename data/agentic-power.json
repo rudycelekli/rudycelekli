@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.37,
-    "high": 102.36,
-    "low": 55.91
+    "base": 75.44,
+    "high": 102.45,
+    "low": 55.96
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1296.3,
+  "engineer_weeks_at_40h": 1297.5,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 69.3,
-        "high": 94.12,
-        "low": 51.42
+        "base": 71.72,
+        "high": 97.38,
+        "low": 53.23
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 127,
-      "public_merged_pull_requests": 174,
-      "public_prs_with_work": 126,
+      "public_authored_pr_commits": 132,
+      "public_merged_pull_requests": 179,
+      "public_prs_with_work": 131,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1386.09,
-        "high": 1882.42,
-        "low": 1028.44
+        "base": 1434.34,
+        "high": 1947.58,
+        "low": 1064.63
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-10",
-  "public_accepted_merge_events": 4308,
-  "public_accepted_pull_requests": 4307,
+  "public_accepted_merge_events": 4313,
+  "public_accepted_pull_requests": 4312,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51851.42,
-    "high": 70422.58,
-    "low": 38464.17
+    "base": 51899.67,
+    "high": 70487.74,
+    "low": 38500.36
   },
   "updated_at_utc": "2026-12-10",
   "window": {
@@ -142857,6 +142857,171 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Apply symbol kind before limiting find results",
       "url": "https://github.com/esconsulting-io/knowwise/pull/16",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-09T23:22:09Z",
+      "evidence": {
+        "additions": 35,
+        "changed_files": 4,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 8.6,
+        "high": 11.61,
+        "low": 6.45
+      },
+      "merged_at": "2026-12-10T16:02:24Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.6,
+          "high": 11.61,
+          "low": 6.45
+        }
+      },
+      "project": "esconsulting-io/knowwise",
+      "pull_request": 20,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Decode outline sources the same way as indexing",
+      "url": "https://github.com/esconsulting-io/knowwise/pull/20",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-09T23:23:52Z",
+      "evidence": {
+        "additions": 199,
+        "changed_files": 5,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 101,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 14.04,
+        "high": 18.96,
+        "low": 10.53
+      },
+      "merged_at": "2026-12-10T16:02:55Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 14.04,
+          "high": 18.96,
+          "low": 10.53
+        }
+      },
+      "project": "esconsulting-io/knowwise",
+      "pull_request": 21,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Handle closed stdout pipes in the CLI",
+      "url": "https://github.com/esconsulting-io/knowwise/pull/21",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-09T23:29:50Z",
+      "evidence": {
+        "additions": 57,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 16,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 9.89,
+        "high": 13.36,
+        "low": 7.42
+      },
+      "merged_at": "2026-12-10T16:07:58Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.89,
+          "high": 13.36,
+          "low": 7.42
+        }
+      },
+      "project": "esconsulting-io/knowwise",
+      "pull_request": 22,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Select the requested nested symbol in cat",
+      "url": "https://github.com/esconsulting-io/knowwise/pull/22",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-09T23:32:56Z",
+      "evidence": {
+        "additions": 8,
+        "changed_files": 4,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 7.25,
+        "high": 9.79,
+        "low": 5.44
+      },
+      "merged_at": "2026-12-10T16:09:47Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.25,
+          "high": 9.79,
+          "low": 5.44
+        }
+      },
+      "project": "esconsulting-io/knowwise",
+      "pull_request": 25,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Report the enclosing symbol in find results",
+      "url": "https://github.com/esconsulting-io/knowwise/pull/25",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-09T23:33:02Z",
+      "evidence": {
+        "additions": 24,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 5,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.47,
+        "high": 11.44,
+        "low": 6.35
+      },
+      "merged_at": "2026-12-10T16:10:54Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.47,
+          "high": 11.44,
+          "low": 6.35
+        }
+      },
+      "project": "esconsulting-io/knowwise",
+      "pull_request": 26,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Allow literal hashes in cat filenames",
+      "url": "https://github.com/esconsulting-io/knowwise/pull/26",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
