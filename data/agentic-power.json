@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.21,
-    "high": 102.15,
-    "low": 55.79
+    "base": 75.25,
+    "high": 102.2,
+    "low": 55.82
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1293.6,
+  "engineer_weeks_at_40h": 1294.3,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 66.6,
-        "high": 90.47,
-        "low": 49.39
+        "base": 67.97,
+        "high": 92.32,
+        "low": 50.42
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 121,
-      "public_merged_pull_requests": 163,
-      "public_prs_with_work": 120,
+      "public_authored_pr_commits": 124,
+      "public_merged_pull_requests": 166,
+      "public_prs_with_work": 123,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1331.99,
-        "high": 1809.37,
-        "low": 987.86
+        "base": 1359.41,
+        "high": 1846.39,
+        "low": 1008.43
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-10",
-  "public_accepted_merge_events": 4297,
-  "public_accepted_pull_requests": 4296,
+  "public_accepted_merge_events": 4300,
+  "public_accepted_pull_requests": 4299,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51744.39,
-    "high": 70278.08,
-    "low": 38383.9
+    "base": 51771.81,
+    "high": 70315.1,
+    "low": 38404.47
   },
   "updated_at_utc": "2026-12-10",
   "window": {
@@ -142494,6 +142494,105 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(packaging): require Python 3.11 to match ClawBench dependency",
       "url": "https://github.com/reacher-z/HarnessBench/pull/21",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-10T03:42:11Z",
+      "evidence": {
+        "additions": 99,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 3
+      },
+      "heh": {
+        "base": 10.03,
+        "high": 13.54,
+        "low": 7.52
+      },
+      "merged_at": "2026-12-10T05:13:39Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 10.03,
+          "high": 13.54,
+          "low": 7.52
+        }
+      },
+      "project": "Asymptote-Labs/agent-beacon",
+      "pull_request": 1643,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Check package install settings for cross-platform drift",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1643",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-10T04:13:24Z",
+      "evidence": {
+        "additions": 48,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 2,
+        "reviews": 3
+      },
+      "heh": {
+        "base": 9.38,
+        "high": 12.67,
+        "low": 7.04
+      },
+      "merged_at": "2026-12-10T05:13:58Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.38,
+          "high": 12.67,
+          "low": 7.04
+        }
+      },
+      "project": "Asymptote-Labs/agent-beacon",
+      "pull_request": 1644,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "memory: stabilize paging when update times tie",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1644",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-10T04:13:25Z",
+      "evidence": {
+        "additions": 34,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 3
+      },
+      "heh": {
+        "base": 8.01,
+        "high": 10.81,
+        "low": 6.01
+      },
+      "merged_at": "2026-12-10T05:14:20Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.01,
+          "high": 10.81,
+          "low": 6.01
+        }
+      },
+      "project": "Asymptote-Labs/agent-beacon",
+      "pull_request": 1645,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "warp: skip oversized task blobs before loading them",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon/pull/1645",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
