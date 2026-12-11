@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.3,
-    "high": 102.27,
-    "low": 55.86
+    "base": 75.33,
+    "high": 102.31,
+    "low": 55.88
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1299.0,
+  "engineer_weeks_at_40h": 1299.4,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 551.3,
-        "high": 745.25,
-        "low": 412.5
+        "base": 551.58,
+        "high": 745.63,
+        "low": 412.71
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4431,
+      "public_authored_pr_commits": 4435,
       "public_merged_pull_requests": 3034,
-      "public_prs_with_work": 3210,
+      "public_prs_with_work": 3212,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34180.57,
-        "high": 46205.36,
-        "low": 25575.03
+        "base": 34198.19,
+        "high": 46229.14,
+        "low": 25588.24
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 134,
-      "public_merged_pull_requests": 186,
+      "public_merged_pull_requests": 188,
       "public_prs_with_work": 133,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-11",
-  "public_accepted_merge_events": 4320,
-  "public_accepted_pull_requests": 4319,
+  "public_accepted_merge_events": 4322,
+  "public_accepted_pull_requests": 4321,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51959.8,
-    "high": 70568.92,
-    "low": 38545.46
+    "base": 51977.42,
+    "high": 70592.7,
+    "low": 38558.67
   },
   "updated_at_utc": "2026-12-11",
   "window": {
@@ -143253,6 +143253,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(web): hide pause indicators when streaming resumes",
       "url": "https://github.com/infiniflow/ragflow/pull/20763",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T15:29:19Z",
+      "evidence": {
+        "additions": 65,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 3,
+        "deletions": 3,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.91,
+        "high": 13.38,
+        "low": 7.43
+      },
+      "merged_at": "2026-12-11T09:28:34Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 9.91,
+          "high": 13.38,
+          "low": 7.43
+        }
+      },
+      "project": "infiniflow/ragflow",
+      "pull_request": 20764,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): include textarea borders in automatic height measurements",
+      "url": "https://github.com/infiniflow/ragflow/pull/20764",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T15:36:27Z",
+      "evidence": {
+        "additions": 30,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 7.71,
+        "high": 10.4,
+        "low": 5.78
+      },
+      "merged_at": "2026-12-11T09:29:09Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.71,
+          "high": 10.4,
+          "low": 5.78
+        }
+      },
+      "project": "infiniflow/ragflow",
+      "pull_request": 20766,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): deduplicate tags within a single input batch",
+      "url": "https://github.com/infiniflow/ragflow/pull/20766",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
