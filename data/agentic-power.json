@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.27,
-    "high": 102.22,
-    "low": 55.84
+    "base": 75.3,
+    "high": 102.27,
+    "low": 55.86
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1298.4,
+  "engineer_weeks_at_40h": 1299.0,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 550.89,
-        "high": 744.69,
-        "low": 412.19
+        "base": 551.3,
+        "high": 745.25,
+        "low": 412.5
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4427,
+      "public_authored_pr_commits": 4431,
       "public_merged_pull_requests": 3034,
-      "public_prs_with_work": 3207,
+      "public_prs_with_work": 3210,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34155.15,
-        "high": 46171.05,
-        "low": 25555.97
+        "base": 34180.57,
+        "high": 46205.36,
+        "low": 25575.03
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 134,
-      "public_merged_pull_requests": 183,
+      "public_merged_pull_requests": 186,
       "public_prs_with_work": 133,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-11",
-  "public_accepted_merge_events": 4317,
-  "public_accepted_pull_requests": 4316,
+  "public_accepted_merge_events": 4320,
+  "public_accepted_pull_requests": 4319,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 51934.38,
-    "high": 70534.61,
-    "low": 38526.4
+    "base": 51959.8,
+    "high": 70568.92,
+    "low": 38545.46
   },
   "updated_at_utc": "2026-12-11",
   "window": {
@@ -143154,6 +143154,105 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(linkedin): enforce the recent bucket quota within a page",
       "url": "https://github.com/mvanhorn/last30days-skill/pull/1782",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T14:29:00Z",
+      "evidence": {
+        "additions": 51,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.41,
+        "high": 11.36,
+        "low": 6.31
+      },
+      "merged_at": "2026-12-11T09:26:17Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.41,
+          "high": 11.36,
+          "low": 6.31
+        }
+      },
+      "project": "infiniflow/ragflow",
+      "pull_request": 20761,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): reject malformed model cache envelopes",
+      "url": "https://github.com/infiniflow/ragflow/pull/20761",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T14:29:09Z",
+      "evidence": {
+        "additions": 47,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.29,
+        "high": 11.18,
+        "low": 6.21
+      },
+      "merged_at": "2026-12-11T09:27:00Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.29,
+          "high": 11.18,
+          "low": 6.21
+        }
+      },
+      "project": "infiniflow/ragflow",
+      "pull_request": 20762,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): honor state in object navigation destinations",
+      "url": "https://github.com/infiniflow/ragflow/pull/20762",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-10T15:29:03Z",
+      "evidence": {
+        "additions": 45,
+        "changed_files": 2,
+        "comments": 2,
+        "commits": 2,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.72,
+        "high": 11.77,
+        "low": 6.54
+      },
+      "merged_at": "2026-12-11T09:27:31Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.72,
+          "high": 11.77,
+          "low": 6.54
+        }
+      },
+      "project": "infiniflow/ragflow",
+      "pull_request": 20763,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): hide pause indicators when streaming resumes",
+      "url": "https://github.com/infiniflow/ragflow/pull/20763",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
