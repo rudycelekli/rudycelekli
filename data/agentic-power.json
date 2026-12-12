@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.57,
-    "high": 102.62,
-    "low": 56.06
+    "base": 75.58,
+    "high": 102.65,
+    "low": 56.07
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1307.3,
+  "engineer_weeks_at_40h": 1307.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.82,
-        "high": 97.43,
-        "low": 53.4
+        "base": 72.28,
+        "high": 98.05,
+        "low": 53.75
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 165,
-      "public_merged_pull_requests": 222,
-      "public_prs_with_work": 163,
+      "public_authored_pr_commits": 166,
+      "public_merged_pull_requests": 223,
+      "public_prs_with_work": 164,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1723.7,
-        "high": 2338.25,
-        "low": 1281.66
+        "base": 1734.74,
+        "high": 2353.15,
+        "low": 1289.94
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-12",
-  "public_accepted_merge_events": 4356,
-  "public_accepted_pull_requests": 4355,
+  "public_accepted_merge_events": 4357,
+  "public_accepted_pull_requests": 4356,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52291.24,
-    "high": 71016.39,
-    "low": 38794.04
+    "base": 52302.28,
+    "high": 71031.29,
+    "low": 38802.32
   },
   "updated_at_utc": "2026-12-12",
   "window": {
@@ -144441,6 +144441,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(train): reject non-finite JSON in evaluation",
       "url": "https://github.com/MervinPraison/PraisonAI/pull/7514",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-11T20:09:39Z",
+      "evidence": {
+        "additions": 55,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 4,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 11.04,
+        "high": 14.9,
+        "low": 8.28
+      },
+      "merged_at": "2026-12-12T16:54:05Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.04,
+          "high": 14.9,
+          "low": 8.28
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7526,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(workflows): give unnamed workflow tasks distinct routing names",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7526",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
