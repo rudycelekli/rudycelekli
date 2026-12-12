@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.54,
-    "high": 102.59,
-    "low": 56.04
+    "base": 75.57,
+    "high": 102.62,
+    "low": 56.06
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1306.9,
+  "engineer_weeks_at_40h": 1307.3,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.11,
-        "high": 96.47,
-        "low": 52.87
+        "base": 71.82,
+        "high": 97.43,
+        "low": 53.4
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 163,
-      "public_merged_pull_requests": 220,
-      "public_prs_with_work": 161,
+      "public_authored_pr_commits": 165,
+      "public_merged_pull_requests": 222,
+      "public_prs_with_work": 163,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1706.7,
-        "high": 2315.3,
-        "low": 1268.91
+        "base": 1723.7,
+        "high": 2338.25,
+        "low": 1281.66
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-12",
-  "public_accepted_merge_events": 4354,
-  "public_accepted_pull_requests": 4353,
+  "public_accepted_merge_events": 4356,
+  "public_accepted_pull_requests": 4355,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52274.24,
-    "high": 70993.44,
-    "low": 38781.29
+    "base": 52291.24,
+    "high": 71016.39,
+    "low": 38794.04
   },
   "updated_at_utc": "2026-12-12",
   "window": {
@@ -144375,6 +144375,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(gateway): keep the replacement long-poll queue registered",
       "url": "https://github.com/MervinPraison/PraisonAI/pull/7517",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:31Z",
+      "evidence": {
+        "additions": 33,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.9,
+        "high": 10.67,
+        "low": 5.93
+      },
+      "merged_at": "2026-12-12T15:28:41Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.9,
+          "high": 10.67,
+          "low": 5.93
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7515,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(knowledge): accept NumPy embeddings from Chroma",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7515",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:31Z",
+      "evidence": {
+        "additions": 52,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 2,
+        "deletions": 5,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.1,
+        "high": 12.28,
+        "low": 6.82
+      },
+      "merged_at": "2026-12-12T15:43:39Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.1,
+          "high": 12.28,
+          "low": 6.82
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7514,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(train): reject non-finite JSON in evaluation",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7514",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
