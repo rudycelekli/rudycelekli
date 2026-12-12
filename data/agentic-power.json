@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.38,
-    "high": 102.38,
-    "low": 55.93
+    "base": 75.53,
+    "high": 102.58,
+    "low": 56.03
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1304.2,
+  "engineer_weeks_at_40h": 1306.7,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 66.61,
-        "high": 90.39,
-        "low": 49.49
+        "base": 70.83,
+        "high": 96.08,
+        "low": 52.66
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 149,
-      "public_merged_pull_requests": 207,
-      "public_prs_with_work": 148,
+      "public_authored_pr_commits": 162,
+      "public_merged_pull_requests": 219,
+      "public_prs_with_work": 160,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1598.53,
-        "high": 2169.25,
-        "low": 1187.79
+        "base": 1699.82,
+        "high": 2306.01,
+        "low": 1263.75
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-12",
-  "public_accepted_merge_events": 4341,
-  "public_accepted_pull_requests": 4340,
+  "public_accepted_merge_events": 4353,
+  "public_accepted_pull_requests": 4352,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52166.07,
-    "high": 70847.39,
-    "low": 38700.17
+    "base": 52267.36,
+    "high": 70984.15,
+    "low": 38776.13
   },
   "updated_at_utc": "2026-12-12",
   "window": {
@@ -143946,6 +143946,402 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(normalize): compare publication timestamps by UTC day",
       "url": "https://github.com/mvanhorn/last30days-skill/pull/1711",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:30Z",
+      "evidence": {
+        "additions": 15,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.16,
+        "high": 9.67,
+        "low": 5.37
+      },
+      "merged_at": "2026-12-12T08:58:18Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.16,
+          "high": 9.67,
+          "low": 5.37
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7510,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(data): measure instruction bigrams within each row",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7510",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:30Z",
+      "evidence": {
+        "additions": 48,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 7,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.54,
+        "high": 11.53,
+        "low": 6.4
+      },
+      "merged_at": "2026-12-12T08:58:41Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.54,
+          "high": 11.53,
+          "low": 6.4
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7511,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(train): restore classifier mode after failed inference",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7511",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:31Z",
+      "evidence": {
+        "additions": 22,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.45,
+        "high": 10.06,
+        "low": 5.59
+      },
+      "merged_at": "2026-12-12T08:59:06Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.45,
+          "high": 10.06,
+          "low": 5.59
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7512,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(data): stream JSONL files during global deduplication",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7512",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:32Z",
+      "evidence": {
+        "additions": 22,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.36,
+        "high": 9.93,
+        "low": 5.52
+      },
+      "merged_at": "2026-12-12T08:59:21Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.36,
+          "high": 9.93,
+          "low": 5.52
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7518,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(gateway): retain declarative schedules after a failed update",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7518",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:08:32Z",
+      "evidence": {
+        "additions": 53,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.57,
+        "high": 11.57,
+        "low": 6.43
+      },
+      "merged_at": "2026-12-12T08:59:55Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.57,
+          "high": 11.57,
+          "low": 6.43
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7520,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(train): prevent duplicate retrieval IDs from overwriting evaluation rows",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7520",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:09:07Z",
+      "evidence": {
+        "additions": 39,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 2,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.08,
+        "high": 10.91,
+        "low": 6.06
+      },
+      "merged_at": "2026-12-12T09:00:24Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.08,
+          "high": 10.91,
+          "low": 6.06
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7521,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ts): reject mismatched knowledge embedding batches",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7521",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:09:07Z",
+      "evidence": {
+        "additions": 33,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.82,
+        "high": 10.56,
+        "low": 5.87
+      },
+      "merged_at": "2026-12-12T09:00:38Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.82,
+          "high": 10.56,
+          "low": 5.87
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7522,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ts): retry failed background session saves",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7522",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:09:07Z",
+      "evidence": {
+        "additions": 72,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 2,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.07,
+        "high": 12.25,
+        "low": 6.8
+      },
+      "merged_at": "2026-12-12T09:00:52Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.07,
+          "high": 12.25,
+          "low": 6.8
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7523,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ts): honor native embedding request options and cancellation",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7523",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-11T20:09:07Z",
+      "evidence": {
+        "additions": 33,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 26,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.66,
+        "high": 13.04,
+        "low": 7.24
+      },
+      "merged_at": "2026-12-12T09:01:03Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.66,
+          "high": 13.04,
+          "low": 7.24
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7524,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ts): isolate include chains across parallel workflow branches",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7524",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-11T20:09:07Z",
+      "evidence": {
+        "additions": 35,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 7,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.12,
+        "high": 12.31,
+        "low": 6.84
+      },
+      "merged_at": "2026-12-12T09:01:15Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.12,
+          "high": 12.31,
+          "low": 6.84
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7525,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ts): clear workflow step timers when execution settles",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7525",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-11T20:09:39Z",
+      "evidence": {
+        "additions": 45,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.22,
+        "high": 12.45,
+        "low": 6.91
+      },
+      "merged_at": "2026-12-12T09:01:29Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.22,
+          "high": 12.45,
+          "low": 6.91
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7527,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(workflows): evaluate expressions in YAML repeat conditions",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7527",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-11T20:10:10Z",
+      "evidence": {
+        "additions": 62,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 2,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.24,
+        "high": 12.48,
+        "low": 6.93
+      },
+      "merged_at": "2026-12-12T09:01:52Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.24,
+          "high": 12.48,
+          "low": 6.93
+        }
+      },
+      "project": "MervinPraison/PraisonAI",
+      "pull_request": 7529,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(hooks): report async tool errors and elapsed time",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/7529",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
