@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.53,
-    "high": 102.58,
-    "low": 56.04
+    "base": 75.73,
+    "high": 102.84,
+    "low": 56.18
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1310.5,
+  "engineer_weeks_at_40h": 1313.8,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 551.67,
-        "high": 745.75,
-        "low": 412.78
+        "base": 553.82,
+        "high": 748.65,
+        "low": 414.39
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4436,
+      "public_authored_pr_commits": 4444,
       "public_merged_pull_requests": 3034,
-      "public_prs_with_work": 3213,
+      "public_prs_with_work": 3221,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34203.49,
-        "high": 46236.3,
-        "low": 25592.21
+        "base": 34336.94,
+        "high": 46416.45,
+        "low": 25692.29
       }
     },
     {
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 70.43,
-        "high": 95.52,
-        "low": 52.39
+        "base": 70.45,
+        "high": 95.54,
+        "low": 52.4
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -415,26 +415,26 @@
       "month": "2026-12",
       "owned_private_commits": 0,
       "owned_private_coverage": "unavailable",
-      "owned_public_commits": 449,
+      "owned_public_commits": 450,
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 175,
-      "public_merged_pull_requests": 234,
+      "public_merged_pull_requests": 242,
       "public_prs_with_work": 173,
-      "repository_default_branch_commits": 449,
+      "repository_default_branch_commits": 450,
       "skilled_human_equivalent_hours": {
-        "base": 1831.17,
-        "high": 2483.44,
-        "low": 1362.16
+        "base": 1831.67,
+        "high": 2484.14,
+        "low": 1362.51
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
-  "owned_public_commits": 1494,
+  "owned_public_commits": 1495,
   "owned_public_through_utc": "2026-12-13",
-  "public_accepted_merge_events": 4368,
-  "public_accepted_pull_requests": 4367,
+  "public_accepted_merge_events": 4376,
+  "public_accepted_pull_requests": 4375,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -443,13 +443,13 @@
   ],
   "public_reused_commit_entries_excluded": 552,
   "repository_count": 99,
-  "repository_default_branch_non_merge_commits": 9482,
+  "repository_default_branch_non_merge_commits": 9483,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52419.49,
-    "high": 71189.64,
-    "low": 38890.13
+    "base": 52553.44,
+    "high": 71370.49,
+    "low": 38990.56
   },
   "updated_at_utc": "2026-12-13",
   "window": {
@@ -144837,6 +144837,270 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Format entity names in PuppetAct model fallback questions",
       "url": "https://github.com/google-deepmind/concordia/pull/450",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T10:19:39Z",
+      "evidence": {
+        "additions": 324,
+        "changed_files": 6,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 14.7,
+        "high": 19.84,
+        "low": 11.02
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 14.7,
+          "high": 19.84,
+          "low": 11.02
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4162,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: add deterministic synthetic federation metadata fixtures",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4162",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T10:31:17Z",
+      "evidence": {
+        "additions": 363,
+        "changed_files": 6,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 15.17,
+        "high": 20.48,
+        "low": 11.38
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 15.17,
+          "high": 20.48,
+          "low": 11.38
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4163,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: preflight secure-aggregation planning counts",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4163",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T10:35:23Z",
+      "evidence": {
+        "additions": 594,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 17.57,
+        "high": 23.72,
+        "low": 13.18
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 17.57,
+          "high": 23.72,
+          "low": 13.18
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4166,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: validate version-bound federation charters",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4166",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T11:13:55Z",
+      "evidence": {
+        "additions": 747,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 18.9,
+        "high": 25.51,
+        "low": 14.17
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 18.9,
+          "high": 25.51,
+          "low": 14.17
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4174,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: verify signed offline federation round and return transfers",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4174",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T11:17:50Z",
+      "evidence": {
+        "additions": 530,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 16.96,
+        "high": 22.9,
+        "low": 12.72
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 16.96,
+          "high": 22.9,
+          "low": 12.72
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4177,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: add transparent federated site weighting",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4177",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-13T11:33:45Z",
+      "evidence": {
+        "additions": 354,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 15.07,
+        "high": 20.34,
+        "low": 11.3
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 15.07,
+          "high": 20.34,
+          "low": 11.3
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4180,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat(training): validate federated checkpoint ancestry (#2835)",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4180",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-10-13T12:11:05Z",
+      "evidence": {
+        "additions": 407,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 14.68,
+        "high": 19.82,
+        "low": 11.01
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 14.68,
+          "high": 19.82,
+          "low": 11.01
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4188,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat: simulate reproducible non-IID synthetic institution partitions",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4188",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-10-13T12:28:09Z",
+      "evidence": {
+        "additions": 723,
+        "changed_files": 8,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 20.4,
+        "high": 27.54,
+        "low": 15.3
+      },
+      "merged_at": "2026-12-13T22:02:23Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 20.4,
+          "high": 27.54,
+          "low": 15.3
+        }
+      },
+      "project": "maziyarpanahi/openmed",
+      "pull_request": 4194,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat(cli): add offline private-learning self-check (#3057)",
+      "url": "https://github.com/maziyarpanahi/openmed/pull/4194",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
