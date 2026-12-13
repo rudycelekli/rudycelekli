@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.5,
-    "high": 102.53,
-    "low": 56.01
+    "base": 75.53,
+    "high": 102.57,
+    "low": 56.04
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1309.9,
+  "engineer_weeks_at_40h": 1310.4,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -366,9 +366,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 93.59,
-        "high": 126.62,
-        "low": 69.93
+        "base": 93.94,
+        "high": 127.09,
+        "low": 70.19
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 1,
@@ -386,14 +386,14 @@
       "owned_public_commits": 221,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 700,
+      "public_authored_pr_commits": 702,
       "public_merged_pull_requests": 858,
-      "public_prs_with_work": 608,
+      "public_prs_with_work": 610,
       "repository_default_branch_commits": 640,
       "skilled_human_equivalent_hours": {
-        "base": 5615.61,
-        "high": 7597.32,
-        "low": 4195.64
+        "base": 5636.39,
+        "high": 7625.38,
+        "low": 4211.23
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 175,
-      "public_merged_pull_requests": 232,
+      "public_merged_pull_requests": 234,
       "public_prs_with_work": 173,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-13",
-  "public_accepted_merge_events": 4366,
-  "public_accepted_pull_requests": 4365,
+  "public_accepted_merge_events": 4368,
+  "public_accepted_pull_requests": 4367,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52396.71,
-    "high": 71158.78,
-    "low": 38873.14
+    "base": 52417.49,
+    "high": 71186.84,
+    "low": 38888.73
   },
   "updated_at_utc": "2026-12-13",
   "window": {
@@ -144771,6 +144771,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(traffic): preserve the selected company in HAR exports",
       "url": "https://github.com/BaaRai/ARTEX/pull/1356",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-04T19:59:30Z",
+      "evidence": {
+        "additions": 149,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 10.69,
+        "high": 14.44,
+        "low": 8.02
+      },
+      "merged_at": "2026-12-13T15:49:17Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.69,
+          "high": 14.44,
+          "low": 8.02
+        }
+      },
+      "project": "google-deepmind/concordia",
+      "pull_request": 451,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Forward logging channels to wrapped question components",
+      "url": "https://github.com/google-deepmind/concordia/pull/451",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-04T19:52:46Z",
+      "evidence": {
+        "additions": 115,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 10.09,
+        "high": 13.62,
+        "low": 7.57
+      },
+      "merged_at": "2026-12-13T15:54:58Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.09,
+          "high": 13.62,
+          "low": 7.57
+        }
+      },
+      "project": "google-deepmind/concordia",
+      "pull_request": 450,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Format entity names in PuppetAct model fallback questions",
+      "url": "https://github.com/google-deepmind/concordia/pull/450",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
