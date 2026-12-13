@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.48,
-    "high": 102.51,
-    "low": 56.0
+    "base": 75.5,
+    "high": 102.53,
+    "low": 56.01
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1309.6,
+  "engineer_weeks_at_40h": 1309.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 69.79,
-        "high": 94.65,
-        "low": 51.92
+        "base": 70.35,
+        "high": 95.41,
+        "low": 52.34
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 445,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 174,
-      "public_merged_pull_requests": 231,
-      "public_prs_with_work": 172,
+      "public_authored_pr_commits": 175,
+      "public_merged_pull_requests": 232,
+      "public_prs_with_work": 173,
       "repository_default_branch_commits": 445,
       "skilled_human_equivalent_hours": {
-        "base": 1814.62,
-        "high": 2461.0,
-        "low": 1349.85
+        "base": 1829.17,
+        "high": 2480.64,
+        "low": 1360.76
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1490,
   "owned_public_through_utc": "2026-12-13",
-  "public_accepted_merge_events": 4365,
-  "public_accepted_pull_requests": 4364,
+  "public_accepted_merge_events": 4366,
+  "public_accepted_pull_requests": 4365,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52382.16,
-    "high": 71139.14,
-    "low": 38862.23
+    "base": 52396.71,
+    "high": 71158.78,
+    "low": 38873.14
   },
   "updated_at_utc": "2026-12-13",
   "window": {
@@ -144738,6 +144738,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(web): clean up clipboard fallback and restore keyboard focus",
       "url": "https://github.com/BaaRai/ARTEX/pull/1360",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-12T15:03:31Z",
+      "evidence": {
+        "additions": 207,
+        "changed_files": 7,
+        "comments": 1,
+        "commits": 3,
+        "deletions": 8,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 14.55,
+        "high": 19.64,
+        "low": 10.91
+      },
+      "merged_at": "2026-12-13T14:23:06Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 14.55,
+          "high": 19.64,
+          "low": 10.91
+        }
+      },
+      "project": "BaaRai/ARTEX",
+      "pull_request": 1356,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(traffic): preserve the selected company in HAR exports",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1356",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
