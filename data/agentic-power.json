@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.76,
-    "high": 102.89,
-    "low": 56.21
+    "base": 75.8,
+    "high": 102.94,
+    "low": 56.24
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1318.3,
+  "engineer_weeks_at_40h": 1318.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -334,9 +334,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 553.82,
-        "high": 748.65,
-        "low": 414.39
+        "base": 554.22,
+        "high": 749.19,
+        "low": 414.69
       },
       "coverage_status": "complete",
       "creation_month_proxy_prs": 17,
@@ -354,14 +354,14 @@
       "owned_public_commits": 433,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 4444,
+      "public_authored_pr_commits": 4447,
       "public_merged_pull_requests": 3034,
-      "public_prs_with_work": 3221,
+      "public_prs_with_work": 3224,
       "repository_default_branch_commits": 1749,
       "skilled_human_equivalent_hours": {
-        "base": 34336.94,
-        "high": 46416.45,
-        "low": 25692.29
+        "base": 34361.52,
+        "high": 46449.63,
+        "low": 25710.72
       }
     },
     {
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.77,
-        "high": 97.33,
-        "low": 53.39
+        "base": 71.82,
+        "high": 97.41,
+        "low": 53.42
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -415,26 +415,26 @@
       "month": "2026-12",
       "owned_private_commits": 0,
       "owned_private_coverage": "unavailable",
-      "owned_public_commits": 493,
+      "owned_public_commits": 496,
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 195,
-      "public_merged_pull_requests": 262,
+      "public_merged_pull_requests": 265,
       "public_prs_with_work": 193,
-      "repository_default_branch_commits": 493,
+      "repository_default_branch_commits": 496,
       "skilled_human_equivalent_hours": {
-        "base": 2009.5,
-        "high": 2725.29,
-        "low": 1494.8
+        "base": 2011.0,
+        "high": 2727.39,
+        "low": 1495.85
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
-  "owned_public_commits": 1538,
+  "owned_public_commits": 1541,
   "owned_public_through_utc": "2026-12-14",
-  "public_accepted_merge_events": 4396,
-  "public_accepted_pull_requests": 4395,
+  "public_accepted_merge_events": 4399,
+  "public_accepted_pull_requests": 4398,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -443,13 +443,13 @@
   ],
   "public_reused_commit_entries_excluded": 552,
   "repository_count": 99,
-  "repository_default_branch_non_merge_commits": 9526,
+  "repository_default_branch_non_merge_commits": 9529,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52731.27,
-    "high": 71611.64,
-    "low": 39122.85
+    "base": 52757.35,
+    "high": 71646.92,
+    "low": 39142.33
   },
   "updated_at_utc": "2026-12-14",
   "window": {
@@ -145761,6 +145761,105 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(knowledge): reject partial in-memory vector batches",
       "url": "https://github.com/MervinPraison/PraisonAI/pull/7593",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-25T03:36:14Z",
+      "evidence": {
+        "additions": 65,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 3
+      },
+      "heh": {
+        "base": 8.96,
+        "high": 12.1,
+        "low": 6.72
+      },
+      "merged_at": "2026-12-14T19:24:24Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.96,
+          "high": 12.1,
+          "low": 6.72
+        }
+      },
+      "project": "cloudflare/security-audit-skill",
+      "pull_request": 102,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix: reject duplicate object keys in findings.json",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/102",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-25T03:36:16Z",
+      "evidence": {
+        "additions": 51,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 3,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 8.51,
+        "high": 11.48,
+        "low": 6.38
+      },
+      "merged_at": "2026-12-14T19:24:24Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 8.51,
+          "high": 11.48,
+          "low": 6.38
+        }
+      },
+      "project": "cloudflare/security-audit-skill",
+      "pull_request": 103,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix: reject duplicate object keys in coverage-ledger.json",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/103",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-10-25T03:36:19Z",
+      "evidence": {
+        "additions": 18,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 7.11,
+        "high": 9.6,
+        "low": 5.33
+      },
+      "merged_at": "2026-12-14T19:24:24Z",
+      "monthly_heh_allocation": {
+        "2026-10": {
+          "base": 7.11,
+          "high": 9.6,
+          "low": 5.33
+        }
+      },
+      "project": "cloudflare/security-audit-skill",
+      "pull_request": 104,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix: reject a coverage unit that excludes its own ordinary attack-class block",
+      "url": "https://github.com/cloudflare/security-audit-skill/pull/104",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
