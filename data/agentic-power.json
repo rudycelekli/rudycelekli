@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.65,
-    "high": 102.74,
-    "low": 56.13
+    "base": 75.8,
+    "high": 102.94,
+    "low": 56.24
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1320.1,
+  "engineer_weeks_at_40h": 1322.8,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -366,9 +366,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 94.43,
-        "high": 127.75,
-        "low": 70.55
+        "base": 96.18,
+        "high": 130.12,
+        "low": 71.87
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 1,
@@ -386,14 +386,14 @@
       "owned_public_commits": 221,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 704,
+      "public_authored_pr_commits": 715,
       "public_merged_pull_requests": 858,
-      "public_prs_with_work": 612,
+      "public_prs_with_work": 623,
       "repository_default_branch_commits": 640,
       "skilled_human_equivalent_hours": {
-        "base": 5665.81,
-        "high": 7665.1,
-        "low": 4233.29
+        "base": 5771.02,
+        "high": 7807.15,
+        "low": 4312.2
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 196,
-      "public_merged_pull_requests": 268,
+      "public_merged_pull_requests": 279,
       "public_prs_with_work": 194,
       "repository_default_branch_commits": 515,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1560,
   "owned_public_through_utc": "2026-12-15",
-  "public_accepted_merge_events": 4402,
-  "public_accepted_pull_requests": 4401,
+  "public_accepted_merge_events": 4413,
+  "public_accepted_pull_requests": 4412,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52805.59,
-    "high": 71712.52,
-    "low": 39178.03
+    "base": 52910.8,
+    "high": 71854.57,
+    "low": 39256.94
   },
   "updated_at_utc": "2026-12-15",
   "window": {
@@ -145959,6 +145959,369 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Use document order for scalar arguments selected on reverse axes",
       "url": "https://github.com/antchfx/xpath/pull/182",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-11-21T08:10:58Z",
+      "evidence": {
+        "additions": 41,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.25,
+        "high": 12.49,
+        "low": 6.94
+      },
+      "merged_at": "2026-12-15T13:34:19Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 9.25,
+          "high": 12.49,
+          "low": 6.94
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 881,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(graph): release the first-map lock when launch fails",
+      "url": "https://github.com/trailhq/Trail-Code/pull/881",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-11-21T08:15:59Z",
+      "evidence": {
+        "additions": 18,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.51,
+        "high": 11.49,
+        "low": 6.38
+      },
+      "merged_at": "2026-12-15T13:36:11Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 8.51,
+          "high": 11.49,
+          "low": 6.38
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 885,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "feat(graph): index MQL5 sources with the C++ grammar",
+      "url": "https://github.com/trailhq/Trail-Code/pull/885",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:15:52Z",
+      "evidence": {
+        "additions": 51,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 16,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.88,
+        "high": 11.99,
+        "low": 6.66
+      },
+      "merged_at": "2026-12-15T13:37:05Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 8.88,
+          "high": 11.99,
+          "low": 6.66
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 883,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ask): preserve single CJK words and whole-character bigrams",
+      "url": "https://github.com/trailhq/Trail-Code/pull/883",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-11-21T08:17:10Z",
+      "evidence": {
+        "additions": 57,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.71,
+        "high": 13.11,
+        "low": 7.29
+      },
+      "merged_at": "2026-12-15T13:37:13Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 9.71,
+          "high": 13.11,
+          "low": 7.29
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 886,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(graph): keep one markdown card per source file",
+      "url": "https://github.com/trailhq/Trail-Code/pull/886",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:06:47Z",
+      "evidence": {
+        "additions": 56,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 14,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.96,
+        "high": 12.1,
+        "low": 6.72
+      },
+      "merged_at": "2026-12-15T13:39:27Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 8.96,
+          "high": 12.1,
+          "low": 6.72
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 874,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(codex): replace quoted MCP server table headers",
+      "url": "https://github.com/trailhq/Trail-Code/pull/874",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:06:53Z",
+      "evidence": {
+        "additions": 63,
+        "changed_files": 5,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 7,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.01,
+        "high": 13.52,
+        "low": 7.51
+      },
+      "merged_at": "2026-12-15T13:39:36Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.01,
+          "high": 13.52,
+          "low": 7.51
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 875,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(opencode): refresh only existing MCP registrations",
+      "url": "https://github.com/trailhq/Trail-Code/pull/875",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-11-21T08:21:00Z",
+      "evidence": {
+        "additions": 59,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 11,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 9.96,
+        "high": 13.45,
+        "low": 7.47
+      },
+      "merged_at": "2026-12-15T13:39:53Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 9.96,
+          "high": 13.45,
+          "low": 7.47
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 888,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Preserve literal Git paths in learning touches",
+      "url": "https://github.com/trailhq/Trail-Code/pull/888",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:10:43Z",
+      "evidence": {
+        "additions": 45,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.35,
+        "high": 11.27,
+        "low": 6.26
+      },
+      "merged_at": "2026-12-15T13:40:30Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 8.35,
+          "high": 11.27,
+          "low": 6.26
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 880,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(init): preserve Unicode in Claude subprocess output",
+      "url": "https://github.com/trailhq/Trail-Code/pull/880",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:10:01Z",
+      "evidence": {
+        "additions": 53,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.48,
+        "high": 11.44,
+        "low": 6.36
+      },
+      "merged_at": "2026-12-15T13:42:26Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 8.48,
+          "high": 11.44,
+          "low": 6.36
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 879,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(cursor): return orientation for installed session-start hooks",
+      "url": "https://github.com/trailhq/Trail-Code/pull/879",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:27:07Z",
+      "evidence": {
+        "additions": 208,
+        "changed_files": 3,
+        "comments": 2,
+        "commits": 1,
+        "deletions": 25,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 12.42,
+        "high": 16.77,
+        "low": 9.31
+      },
+      "merged_at": "2026-12-15T13:42:35Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 12.42,
+          "high": 16.77,
+          "low": 9.31
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 892,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Upgrade Bun-global Trail installations in place",
+      "url": "https://github.com/trailhq/Trail-Code/pull/892",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-21T08:07:55Z",
+      "evidence": {
+        "additions": 74,
+        "changed_files": 5,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 23,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.68,
+        "high": 14.42,
+        "low": 8.01
+      },
+      "merged_at": "2026-12-15T13:44:20Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.68,
+          "high": 14.42,
+          "low": 8.01
+        }
+      },
+      "project": "trailhq/Trail-Code",
+      "pull_request": 876,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix: keep optional worker launch errors out of foreground commands",
+      "url": "https://github.com/trailhq/Trail-Code/pull/876",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
