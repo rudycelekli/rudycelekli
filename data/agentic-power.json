@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.64,
-    "high": 102.72,
-    "low": 56.12
+    "base": 75.65,
+    "high": 102.74,
+    "low": 56.13
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1319.9,
+  "engineer_weeks_at_40h": 1320.1,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -366,9 +366,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 94.26,
-        "high": 127.52,
-        "low": 70.42
+        "base": 94.43,
+        "high": 127.75,
+        "low": 70.55
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 1,
@@ -386,14 +386,14 @@
       "owned_public_commits": 221,
       "owned_public_coverage": "complete",
       "partial_month": false,
-      "public_authored_pr_commits": 703,
+      "public_authored_pr_commits": 704,
       "public_merged_pull_requests": 858,
-      "public_prs_with_work": 611,
+      "public_prs_with_work": 612,
       "repository_default_branch_commits": 640,
       "skilled_human_equivalent_hours": {
-        "base": 5655.33,
-        "high": 7650.95,
-        "low": 4225.43
+        "base": 5665.81,
+        "high": 7665.1,
+        "low": 4233.29
       }
     },
     {
@@ -419,7 +419,7 @@
       "owned_public_coverage": "complete",
       "partial_month": true,
       "public_authored_pr_commits": 196,
-      "public_merged_pull_requests": 267,
+      "public_merged_pull_requests": 268,
       "public_prs_with_work": 194,
       "repository_default_branch_commits": 515,
       "skilled_human_equivalent_hours": {
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1560,
   "owned_public_through_utc": "2026-12-15",
-  "public_accepted_merge_events": 4401,
-  "public_accepted_pull_requests": 4400,
+  "public_accepted_merge_events": 4402,
+  "public_accepted_pull_requests": 4401,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52795.11,
-    "high": 71698.37,
-    "low": 39170.17
+    "base": 52805.59,
+    "high": 71712.52,
+    "low": 39178.03
   },
   "updated_at_utc": "2026-12-15",
   "window": {
@@ -145926,6 +145926,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(train): preserve single JSON records with a data field",
       "url": "https://github.com/MervinPraison/PraisonAI/pull/7600",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-11-01T16:59:43Z",
+      "evidence": {
+        "additions": 107,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 13,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.48,
+        "high": 14.15,
+        "low": 7.86
+      },
+      "merged_at": "2026-12-15T13:01:39Z",
+      "monthly_heh_allocation": {
+        "2026-11": {
+          "base": 10.48,
+          "high": 14.15,
+          "low": 7.86
+        }
+      },
+      "project": "antchfx/xpath",
+      "pull_request": 182,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Use document order for scalar arguments selected on reverse axes",
+      "url": "https://github.com/antchfx/xpath/pull/182",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
