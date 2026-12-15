@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.8,
-    "high": 102.94,
-    "low": 56.24
+    "base": 75.81,
+    "high": 102.96,
+    "low": 56.25
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1322.8,
+  "engineer_weeks_at_40h": 1322.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 67.66,
-        "high": 91.78,
-        "low": 50.32
+        "base": 67.88,
+        "high": 92.07,
+        "low": 50.48
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 515,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 196,
-      "public_merged_pull_requests": 279,
-      "public_prs_with_work": 194,
+      "public_authored_pr_commits": 197,
+      "public_merged_pull_requests": 280,
+      "public_prs_with_work": 195,
       "repository_default_branch_commits": 515,
       "skilled_human_equivalent_hours": {
-        "base": 2029.82,
-        "high": 2753.27,
-        "low": 1509.49
+        "base": 2036.32,
+        "high": 2762.05,
+        "low": 1514.37
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1560,
   "owned_public_through_utc": "2026-12-15",
-  "public_accepted_merge_events": 4413,
-  "public_accepted_pull_requests": 4412,
+  "public_accepted_merge_events": 4414,
+  "public_accepted_pull_requests": 4413,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52910.8,
-    "high": 71854.57,
-    "low": 39256.94
+    "base": 52917.3,
+    "high": 71863.35,
+    "low": 39261.82
   },
   "updated_at_utc": "2026-12-15",
   "window": {
@@ -146322,6 +146322,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix: keep optional worker launch errors out of foreground commands",
       "url": "https://github.com/trailhq/Trail-Code/pull/876",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-15T00:32:53Z",
+      "evidence": {
+        "additions": 14,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 2,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 6.5,
+        "high": 8.78,
+        "low": 4.88
+      },
+      "merged_at": "2026-12-15T17:05:17Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.5,
+          "high": 8.78,
+          "low": 4.88
+        }
+      },
+      "project": "konic-labs/kubic",
+      "pull_request": 55,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "test(tls): make ephemeral certificates portable across OpenSSL variants",
+      "url": "https://github.com/konic-labs/kubic/pull/55",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
