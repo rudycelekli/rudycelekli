@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.94,
-    "high": 103.13,
-    "low": 56.34
+    "base": 75.97,
+    "high": 103.17,
+    "low": 56.37
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1325.1,
+  "engineer_weeks_at_40h": 1325.7,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 70.8,
-        "high": 96.01,
-        "low": 52.67
+        "base": 71.53,
+        "high": 97.01,
+        "low": 53.22
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -415,26 +415,26 @@
       "month": "2026-12",
       "owned_private_commits": 0,
       "owned_private_coverage": "unavailable",
-      "owned_public_commits": 518,
+      "owned_public_commits": 521,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 207,
-      "public_merged_pull_requests": 289,
-      "public_prs_with_work": 204,
-      "repository_default_branch_commits": 518,
+      "public_authored_pr_commits": 210,
+      "public_merged_pull_requests": 291,
+      "public_prs_with_work": 206,
+      "repository_default_branch_commits": 521,
       "skilled_human_equivalent_hours": {
-        "base": 2123.94,
-        "high": 2880.41,
-        "low": 1580.02
+        "base": 2146.02,
+        "high": 2910.3,
+        "low": 1596.51
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
-  "owned_public_commits": 1563,
+  "owned_public_commits": 1566,
   "owned_public_through_utc": "2026-12-15",
-  "public_accepted_merge_events": 4423,
-  "public_accepted_pull_requests": 4422,
+  "public_accepted_merge_events": 4425,
+  "public_accepted_pull_requests": 4424,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -443,13 +443,13 @@
   ],
   "public_reused_commit_entries_excluded": 552,
   "repository_count": 99,
-  "repository_default_branch_non_merge_commits": 9551,
+  "repository_default_branch_non_merge_commits": 9554,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53004.92,
-    "high": 71981.71,
-    "low": 39327.47
+    "base": 53027.0,
+    "high": 72011.6,
+    "low": 39343.96
   },
   "updated_at_utc": "2026-12-15",
   "window": {
@@ -146652,6 +146652,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(audit): reject ambiguous and impossible time filters",
       "url": "https://github.com/konic-labs/kubic/pull/61",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:48:10Z",
+      "evidence": {
+        "additions": 23,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 21,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.03,
+        "high": 12.2,
+        "low": 6.78
+      },
+      "merged_at": "2026-12-15T22:33:03Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.03,
+          "high": 12.2,
+          "low": 6.78
+        }
+      },
+      "project": "konic-labs/kubic",
+      "pull_request": 63,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sessions): keep attach JSON output machine-readable",
+      "url": "https://github.com/konic-labs/kubic/pull/63",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:48:10Z",
+      "evidence": {
+        "additions": 62,
+        "changed_files": 6,
+        "comments": 0,
+        "commits": 3,
+        "deletions": 15,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 11.55,
+        "high": 15.59,
+        "low": 8.66
+      },
+      "merged_at": "2026-12-15T22:48:39Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.55,
+          "high": 15.59,
+          "low": 8.66
+        }
+      },
+      "project": "konic-labs/kubic",
+      "pull_request": 64,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(git): keep newest commits when clipping log output",
+      "url": "https://github.com/konic-labs/kubic/pull/64",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
