@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.86,
-    "high": 103.02,
-    "low": 56.28
+    "base": 75.92,
+    "high": 103.1,
+    "low": 56.33
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1323.7,
+  "engineer_weeks_at_40h": 1324.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 68.95,
-        "high": 93.52,
-        "low": 51.28
+        "base": 70.44,
+        "high": 95.53,
+        "low": 52.4
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 515,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 200,
-      "public_merged_pull_requests": 283,
-      "public_prs_with_work": 198,
+      "public_authored_pr_commits": 206,
+      "public_merged_pull_requests": 288,
+      "public_prs_with_work": 203,
       "repository_default_branch_commits": 515,
       "skilled_human_equivalent_hours": {
-        "base": 2068.51,
-        "high": 2805.5,
-        "low": 1538.52
+        "base": 2113.21,
+        "high": 2865.85,
+        "low": 1572.05
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1560,
   "owned_public_through_utc": "2026-12-15",
-  "public_accepted_merge_events": 4417,
-  "public_accepted_pull_requests": 4416,
+  "public_accepted_merge_events": 4422,
+  "public_accepted_pull_requests": 4421,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 52949.49,
-    "high": 71906.8,
-    "low": 39285.97
+    "base": 52994.19,
+    "high": 71967.15,
+    "low": 39319.5
   },
   "updated_at_utc": "2026-12-15",
   "window": {
@@ -146454,6 +146454,171 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(cost): exclude copied requests from fork usage",
       "url": "https://github.com/konic-labs/kubic/pull/58",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T04:46:12Z",
+      "evidence": {
+        "additions": 38,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 13,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.41,
+        "high": 11.36,
+        "low": 6.31
+      },
+      "merged_at": "2026-12-15T20:06:49Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.41,
+          "high": 11.36,
+          "low": 6.31
+        }
+      },
+      "project": "BaaRai/ARTEX",
+      "pull_request": 1507,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): deduplicate persisted logs after live replay",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1507",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T04:46:17Z",
+      "evidence": {
+        "additions": 33,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.82,
+        "high": 10.56,
+        "low": 5.87
+      },
+      "merged_at": "2026-12-15T20:06:55Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.82,
+          "high": 10.56,
+          "low": 5.87
+        }
+      },
+      "project": "BaaRai/ARTEX",
+      "pull_request": 1508,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(archivestore): preserve configured S3 prefixes in archive locations",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1508",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T04:46:26Z",
+      "evidence": {
+        "additions": 34,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.01,
+        "high": 10.81,
+        "low": 6.01
+      },
+      "merged_at": "2026-12-15T20:07:04Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.01,
+          "high": 10.81,
+          "low": 6.01
+        }
+      },
+      "project": "BaaRai/ARTEX",
+      "pull_request": 1510,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(verify): check Go files before staging",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1510",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T04:46:21Z",
+      "evidence": {
+        "additions": 30,
+        "changed_files": 9,
+        "comments": 1,
+        "commits": 2,
+        "deletions": 2,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 10.7,
+        "high": 14.44,
+        "low": 8.02
+      },
+      "merged_at": "2026-12-15T20:07:29Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 10.7,
+          "high": 14.44,
+          "low": 8.02
+        }
+      },
+      "project": "BaaRai/ARTEX",
+      "pull_request": 1509,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(web): name the rows-per-page selector for assistive technology",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1509",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T00:32:54Z",
+      "evidence": {
+        "additions": 66,
+        "changed_files": 3,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 2,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.76,
+        "high": 13.18,
+        "low": 7.32
+      },
+      "merged_at": "2026-12-15T20:29:41Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.76,
+          "high": 13.18,
+          "low": 7.32
+        }
+      },
+      "project": "konic-labs/kubic",
+      "pull_request": 59,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(cost): include requests before context changes",
+      "url": "https://github.com/konic-labs/kubic/pull/59",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
