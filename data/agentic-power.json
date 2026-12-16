@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 76.04,
-    "high": 103.26,
-    "low": 56.42
+    "base": 76.05,
+    "high": 103.28,
+    "low": 56.43
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1330.6,
+  "engineer_weeks_at_40h": 1330.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 73.26,
-        "high": 99.33,
-        "low": 54.53
+        "base": 73.62,
+        "high": 99.82,
+        "low": 54.8
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 542,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 245,
-      "public_merged_pull_requests": 313,
-      "public_prs_with_work": 228,
+      "public_authored_pr_commits": 247,
+      "public_merged_pull_requests": 314,
+      "public_prs_with_work": 229,
       "repository_default_branch_commits": 542,
       "skilled_human_equivalent_hours": {
-        "base": 2344.47,
-        "high": 3178.71,
-        "low": 1744.82
+        "base": 2355.98,
+        "high": 3194.25,
+        "low": 1753.45
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1587,
   "owned_public_through_utc": "2026-12-16",
-  "public_accepted_merge_events": 4447,
-  "public_accepted_pull_requests": 4446,
+  "public_accepted_merge_events": 4448,
+  "public_accepted_pull_requests": 4447,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53225.45,
-    "high": 72280.01,
-    "low": 39492.27
+    "base": 53236.96,
+    "high": 72295.55,
+    "low": 39500.9
   },
   "updated_at_utc": "2026-12-16",
   "window": {
@@ -147444,6 +147444,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(node): read package engines from UTF-8 BOM manifests",
       "url": "https://github.com/erkamyaman/rust-anything/pull/2482",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-10T03:49:46Z",
+      "evidence": {
+        "additions": 59,
+        "changed_files": 8,
+        "comments": 1,
+        "commits": 2,
+        "deletions": 9,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 11.51,
+        "high": 15.54,
+        "low": 8.63
+      },
+      "merged_at": "2026-12-16T16:21:22Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.51,
+          "high": 15.54,
+          "low": 8.63
+        }
+      },
+      "project": "jesdga95/basalt",
+      "pull_request": 2146,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "serve: add opt-in load-first routing for GPU request pools",
+      "url": "https://github.com/jesdga95/basalt/pull/2146",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
