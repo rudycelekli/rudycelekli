@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
     "base": 76.07,
-    "high": 103.3,
-    "low": 56.44
+    "high": 103.31,
+    "low": 56.45
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1331.1,
+  "engineer_weeks_at_40h": 1331.3,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 73.91,
-        "high": 100.21,
-        "low": 54.99
+        "base": 74.1,
+        "high": 100.48,
+        "low": 55.14
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -415,26 +415,26 @@
       "month": "2026-12",
       "owned_private_commits": 0,
       "owned_private_coverage": "unavailable",
-      "owned_public_commits": 560,
+      "owned_public_commits": 564,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 247,
-      "public_merged_pull_requests": 314,
-      "public_prs_with_work": 229,
-      "repository_default_branch_commits": 560,
+      "public_authored_pr_commits": 248,
+      "public_merged_pull_requests": 315,
+      "public_prs_with_work": 230,
+      "repository_default_branch_commits": 564,
       "skilled_human_equivalent_hours": {
-        "base": 2364.98,
-        "high": 3206.85,
-        "low": 1759.75
+        "base": 2371.28,
+        "high": 3215.45,
+        "low": 1764.37
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
-  "owned_public_commits": 1605,
+  "owned_public_commits": 1609,
   "owned_public_through_utc": "2026-12-16",
-  "public_accepted_merge_events": 4448,
-  "public_accepted_pull_requests": 4447,
+  "public_accepted_merge_events": 4449,
+  "public_accepted_pull_requests": 4448,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -443,13 +443,13 @@
   ],
   "public_reused_commit_entries_excluded": 552,
   "repository_count": 99,
-  "repository_default_branch_non_merge_commits": 9593,
+  "repository_default_branch_non_merge_commits": 9597,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53245.96,
-    "high": 72308.15,
-    "low": 39507.2
+    "base": 53252.26,
+    "high": 72316.75,
+    "low": 39511.82
   },
   "updated_at_utc": "2026-12-16",
   "window": {
@@ -147477,6 +147477,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "serve: add opt-in load-first routing for GPU request pools",
       "url": "https://github.com/jesdga95/basalt/pull/2146",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T20:08:38Z",
+      "evidence": {
+        "additions": 1,
+        "changed_files": 1,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 4.3,
+        "high": 5.8,
+        "low": 3.22
+      },
+      "merged_at": "2026-12-16T20:44:46Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 4.3,
+          "high": 5.8,
+          "low": 3.22
+        }
+      },
+      "project": "danieldaeschle/rusty-teams",
+      "pull_request": 948,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "docs(macos): explain how to open Firefox during a Teams session",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/948",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
