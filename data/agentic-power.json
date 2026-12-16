@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 76.07,
-    "high": 103.31,
-    "low": 56.45
+    "base": 76.1,
+    "high": 103.34,
+    "low": 56.46
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1331.3,
+  "engineer_weeks_at_40h": 1331.7,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 74.1,
-        "high": 100.48,
-        "low": 55.14
+        "base": 74.63,
+        "high": 101.19,
+        "low": 55.53
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -415,26 +415,26 @@
       "month": "2026-12",
       "owned_private_commits": 0,
       "owned_private_coverage": "unavailable",
-      "owned_public_commits": 564,
+      "owned_public_commits": 567,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 248,
-      "public_merged_pull_requests": 315,
-      "public_prs_with_work": 230,
-      "repository_default_branch_commits": 564,
+      "public_authored_pr_commits": 250,
+      "public_merged_pull_requests": 317,
+      "public_prs_with_work": 232,
+      "repository_default_branch_commits": 567,
       "skilled_human_equivalent_hours": {
-        "base": 2371.28,
-        "high": 3215.45,
-        "low": 1764.37
+        "base": 2388.02,
+        "high": 3238.13,
+        "low": 1776.86
       }
     }
   ],
   "owned_private_commits": 7988,
   "owned_private_through_utc": "2026-11-03",
-  "owned_public_commits": 1609,
+  "owned_public_commits": 1612,
   "owned_public_through_utc": "2026-12-16",
-  "public_accepted_merge_events": 4449,
-  "public_accepted_pull_requests": 4448,
+  "public_accepted_merge_events": 4451,
+  "public_accepted_pull_requests": 4450,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -443,13 +443,13 @@
   ],
   "public_reused_commit_entries_excluded": 552,
   "repository_count": 99,
-  "repository_default_branch_non_merge_commits": 9597,
+  "repository_default_branch_non_merge_commits": 9600,
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53252.26,
-    "high": 72316.75,
-    "low": 39511.82
+    "base": 53269.0,
+    "high": 72339.43,
+    "low": 39524.31
   },
   "updated_at_utc": "2026-12-16",
   "window": {
@@ -147510,6 +147510,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "docs(macos): explain how to open Firefox during a Teams session",
       "url": "https://github.com/danieldaeschle/rusty-teams/pull/948",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T20:13:52Z",
+      "evidence": {
+        "additions": 30,
+        "changed_files": 1,
+        "comments": 0,
+        "commits": 1,
+        "deletions": 8,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.62,
+        "high": 10.29,
+        "low": 5.72
+      },
+      "merged_at": "2026-12-16T21:00:55Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.62,
+          "high": 10.29,
+          "low": 5.72
+        }
+      },
+      "project": "danieldaeschle/rusty-teams",
+      "pull_request": 953,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(files): keep channel subfolders linked to their drive",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/953",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T20:10:12Z",
+      "evidence": {
+        "additions": 37,
+        "changed_files": 1,
+        "comments": 1,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.62,
+        "high": 10.29,
+        "low": 5.72
+      },
+      "merged_at": "2026-12-16T21:00:59Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.62,
+          "high": 10.29,
+          "low": 5.72
+        }
+      },
+      "project": "danieldaeschle/rusty-teams",
+      "pull_request": 951,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(captions): show duplicate results from one update only once",
+      "url": "https://github.com/danieldaeschle/rusty-teams/pull/951",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
