@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.8,
-    "high": 102.94,
-    "low": 56.24
+    "base": 76.03,
+    "high": 103.25,
+    "low": 56.42
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1326.6,
+  "engineer_weeks_at_40h": 1330.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 68.2,
-        "high": 92.5,
-        "low": 50.73
+        "base": 73.22,
+        "high": 99.27,
+        "low": 54.49
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 539,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 212,
-      "public_merged_pull_requests": 293,
-      "public_prs_with_work": 208,
+      "public_authored_pr_commits": 245,
+      "public_merged_pull_requests": 313,
+      "public_prs_with_work": 228,
       "repository_default_branch_commits": 539,
       "skilled_human_equivalent_hours": {
-        "base": 2182.5,
-        "high": 2960.01,
-        "low": 1623.42
+        "base": 2342.97,
+        "high": 3176.61,
+        "low": 1743.77
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1584,
   "owned_public_through_utc": "2026-12-16",
-  "public_accepted_merge_events": 4427,
-  "public_accepted_pull_requests": 4426,
+  "public_accepted_merge_events": 4447,
+  "public_accepted_pull_requests": 4446,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53063.48,
-    "high": 72061.31,
-    "low": 39370.87
+    "base": 53223.95,
+    "high": 72277.91,
+    "low": 39491.22
   },
   "updated_at_utc": "2026-12-16",
   "window": {
@@ -146784,6 +146784,666 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(tui): keep drafts on the new side of session switches",
       "url": "https://github.com/konic-labs/kubic/pull/62",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:27Z",
+      "evidence": {
+        "additions": 18,
+        "changed_files": 2,
+        "comments": 4,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.16,
+        "high": 9.67,
+        "low": 5.37
+      },
+      "merged_at": "2026-12-16T13:02:50Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.16,
+          "high": 9.67,
+          "low": 5.37
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2483,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(coverage): avoid argument advice for nullary exports",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2483",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:56:17Z",
+      "evidence": {
+        "additions": 11,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.76,
+        "high": 9.12,
+        "low": 5.07
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.76,
+          "high": 9.12,
+          "low": 5.07
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2458,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(gate): accept a UTF-8 BOM in saved JUnit input",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2458",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:27Z",
+      "evidence": {
+        "additions": 13,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 4,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.71,
+        "high": 9.05,
+        "low": 5.03
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.71,
+          "high": 9.05,
+          "low": 5.03
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2459,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(analyze): reject Node versions with extra components",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2459",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:34Z",
+      "evidence": {
+        "additions": 14,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.59,
+        "high": 8.9,
+        "low": 4.94
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.59,
+          "high": 8.9,
+          "low": 4.94
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2460,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(java): recognize Gradle compile-only dependency scopes",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2460",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:42Z",
+      "evidence": {
+        "additions": 76,
+        "changed_files": 1,
+        "comments": 5,
+        "commits": 3,
+        "deletions": 11,
+        "reviews": 8
+      },
+      "heh": {
+        "base": 10.05,
+        "high": 13.56,
+        "low": 7.54
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 10.05,
+          "high": 13.56,
+          "low": 7.54
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2461,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(js): resolve aliases declared in jsconfig.json",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2461",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:47Z",
+      "evidence": {
+        "additions": 94,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 6,
+        "reviews": 4
+      },
+      "heh": {
+        "base": 9.85,
+        "high": 13.3,
+        "low": 7.39
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.85,
+          "high": 13.3,
+          "low": 7.39
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2462,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(java): keep standalone sources out of nested build modules",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2462",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:52Z",
+      "evidence": {
+        "additions": 112,
+        "changed_files": 1,
+        "comments": 5,
+        "commits": 3,
+        "deletions": 19,
+        "reviews": 6
+      },
+      "heh": {
+        "base": 11.0,
+        "high": 14.85,
+        "low": 8.25
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.0,
+          "high": 14.85,
+          "low": 8.25
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2463,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(analyze): respect Node fallbacks in .tool-versions",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2463",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:57:56Z",
+      "evidence": {
+        "additions": 34,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 19,
+        "reviews": 5
+      },
+      "heh": {
+        "base": 8.63,
+        "high": 11.65,
+        "low": 6.47
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.63,
+          "high": 11.65,
+          "low": 6.47
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2464,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(python): read indented setup.cfg dependency options",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2464",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T01:58:02Z",
+      "evidence": {
+        "additions": 62,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 0,
+        "reviews": 5
+      },
+      "heh": {
+        "base": 7.89,
+        "high": 10.66,
+        "low": 5.92
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.89,
+          "high": 10.66,
+          "low": 5.92
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2465,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(python): omit bare archive files from registry dependencies",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2465",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T01:58:06Z",
+      "evidence": {
+        "additions": 66,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 11,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.3,
+        "high": 11.2,
+        "low": 6.22
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.3,
+          "high": 11.2,
+          "low": 6.22
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2466,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(ruby): read gemspec dependencies from actual calls",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2466",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:58:11Z",
+      "evidence": {
+        "additions": 74,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 3,
+        "deletions": 4,
+        "reviews": 5
+      },
+      "heh": {
+        "base": 9.82,
+        "high": 13.26,
+        "low": 7.37
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.82,
+          "high": 13.26,
+          "low": 7.37
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2467,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(python): follow quoted requirements file includes",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2467",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:58:45Z",
+      "evidence": {
+        "additions": 44,
+        "changed_files": 1,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 4,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.47,
+        "high": 11.43,
+        "low": 6.35
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.47,
+          "high": 11.43,
+          "low": 6.35
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2468,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(go): keep loose files separate from nested modules",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2468",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:58:52Z",
+      "evidence": {
+        "additions": 21,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.96,
+        "high": 9.4,
+        "low": 5.22
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.96,
+          "high": 9.4,
+          "low": 5.22
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2469,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(bench): reject comparisons with nonpositive original timings",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2469",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T01:59:01Z",
+      "evidence": {
+        "additions": 45,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 2,
+        "deletions": 2,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.44,
+        "high": 11.39,
+        "low": 6.33
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.44,
+          "high": 11.39,
+          "low": 6.33
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2470,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(report): keep whole-app entry paths inside their Markdown cells",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2470",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:00:57Z",
+      "evidence": {
+        "additions": 23,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.01,
+        "high": 9.46,
+        "low": 5.26
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.01,
+          "high": 9.46,
+          "low": 5.26
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2471,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(audit): read UTF-8 BOM before the first audit record",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2471",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:02Z",
+      "evidence": {
+        "additions": 22,
+        "changed_files": 3,
+        "comments": 4,
+        "commits": 2,
+        "deletions": 9,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.56,
+        "high": 11.55,
+        "low": 6.42
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.56,
+          "high": 11.55,
+          "low": 6.42
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2472,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(cache): keep dry runs measurement-only in text and JSON",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2472",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:08Z",
+      "evidence": {
+        "additions": 26,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 7.19,
+        "high": 9.7,
+        "low": 5.39
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 7.19,
+          "high": 9.7,
+          "low": 5.39
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2473,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(cache): measure cache directories reached through symlinks",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2473",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:13Z",
+      "evidence": {
+        "additions": 8,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 1,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.2,
+        "high": 8.37,
+        "low": 4.65
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.2,
+          "high": 8.37,
+          "low": 4.65
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2480,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Show cache sizes using terabytes and larger units",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2480",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:18Z",
+      "evidence": {
+        "additions": 18,
+        "changed_files": 1,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 0,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 6.76,
+        "high": 9.12,
+        "low": 5.07
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.76,
+          "high": 9.12,
+          "low": 5.07
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2481,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(cases): keep escaped object keys out of marker counts",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2481",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T02:01:22Z",
+      "evidence": {
+        "additions": 37,
+        "changed_files": 2,
+        "comments": 3,
+        "commits": 1,
+        "deletions": 5,
+        "reviews": 0
+      },
+      "heh": {
+        "base": 8.12,
+        "high": 10.96,
+        "low": 6.09
+      },
+      "merged_at": "2026-12-16T13:02:51Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.12,
+          "high": 10.96,
+          "low": 6.09
+        }
+      },
+      "project": "erkamyaman/rust-anything",
+      "pull_request": 2482,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(node): read package engines from UTF-8 BOM manifests",
+      "url": "https://github.com/erkamyaman/rust-anything/pull/2482",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
