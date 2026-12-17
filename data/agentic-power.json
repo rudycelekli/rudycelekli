@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.95,
-    "high": 103.15,
-    "low": 56.36
+    "base": 76.02,
+    "high": 103.24,
+    "low": 56.41
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1333.0,
+  "engineer_weeks_at_40h": 1334.2,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.71,
-        "high": 97.25,
-        "low": 53.35
+        "base": 73.12,
+        "high": 99.16,
+        "low": 54.41
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 593,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 255,
-      "public_merged_pull_requests": 321,
-      "public_prs_with_work": 236,
+      "public_authored_pr_commits": 260,
+      "public_merged_pull_requests": 326,
+      "public_prs_with_work": 241,
       "repository_default_branch_commits": 593,
       "skilled_human_equivalent_hours": {
-        "base": 2438.29,
-        "high": 3306.64,
-        "low": 1813.91
+        "base": 2486.17,
+        "high": 3371.29,
+        "low": 1849.82
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1638,
   "owned_public_through_utc": "2026-12-17",
-  "public_accepted_merge_events": 4455,
-  "public_accepted_pull_requests": 4454,
+  "public_accepted_merge_events": 4460,
+  "public_accepted_pull_requests": 4459,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53319.27,
-    "high": 72407.94,
-    "low": 39561.36
+    "base": 53367.15,
+    "high": 72472.59,
+    "low": 39597.27
   },
   "updated_at_utc": "2026-12-17",
   "window": {
@@ -147708,6 +147708,171 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(sign-in): open the sign-in window for the Microsoft passkey step",
       "url": "https://github.com/danieldaeschle/rusty-teams/pull/949",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:52:34Z",
+      "evidence": {
+        "additions": 38,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 2,
+        "deletions": 11,
+        "reviews": 4
+      },
+      "heh": {
+        "base": 9.2,
+        "high": 12.42,
+        "low": 6.9
+      },
+      "merged_at": "2026-12-17T13:05:15Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.2,
+          "high": 12.42,
+          "low": 6.9
+        }
+      },
+      "project": "Gradiated/grad",
+      "pull_request": 169,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sdk-python): keep token segments aligned after rejected appends",
+      "url": "https://github.com/Gradiated/grad/pull/169",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:54:13Z",
+      "evidence": {
+        "additions": 15,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 2,
+        "deletions": 5,
+        "reviews": 4
+      },
+      "heh": {
+        "base": 8.06,
+        "high": 10.88,
+        "low": 6.05
+      },
+      "merged_at": "2026-12-17T13:05:22Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.06,
+          "high": 10.88,
+          "low": 6.05
+        }
+      },
+      "project": "Gradiated/grad",
+      "pull_request": 183,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sdk-ts): defer page requests until iteration starts",
+      "url": "https://github.com/Gradiated/grad/pull/183",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-15T01:53:45Z",
+      "evidence": {
+        "additions": 26,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 4,
+        "deletions": 3,
+        "reviews": 7
+      },
+      "heh": {
+        "base": 8.47,
+        "high": 11.44,
+        "low": 6.35
+      },
+      "merged_at": "2026-12-17T13:25:45Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.47,
+          "high": 11.44,
+          "low": 6.35
+        }
+      },
+      "project": "Gradiated/grad",
+      "pull_request": 178,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sdk-go): keep the latest cursor across duplicate SSE events",
+      "url": "https://github.com/Gradiated/grad/pull/178",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:53:45Z",
+      "evidence": {
+        "additions": 89,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 3,
+        "deletions": 23,
+        "reviews": 7
+      },
+      "heh": {
+        "base": 11.31,
+        "high": 15.27,
+        "low": 8.48
+      },
+      "merged_at": "2026-12-17T13:26:35Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 11.31,
+          "high": 15.27,
+          "low": 8.48
+        }
+      },
+      "project": "Gradiated/grad",
+      "pull_request": 177,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sdk-python): stream large dataset pushes into staging",
+      "url": "https://github.com/Gradiated/grad/pull/177",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-15T01:54:12Z",
+      "evidence": {
+        "additions": 71,
+        "changed_files": 3,
+        "comments": 1,
+        "commits": 4,
+        "deletions": 0,
+        "reviews": 7
+      },
+      "heh": {
+        "base": 10.84,
+        "high": 14.64,
+        "low": 8.13
+      },
+      "merged_at": "2026-12-17T13:27:09Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 10.84,
+          "high": 14.64,
+          "low": 8.13
+        }
+      },
+      "project": "Gradiated/grad",
+      "pull_request": 182,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(sdk-ts): close dataset iterators when a push fails",
+      "url": "https://github.com/Gradiated/grad/pull/182",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
