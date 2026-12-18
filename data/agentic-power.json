@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.95,
-    "high": 103.13,
-    "low": 56.35
+    "base": 75.96,
+    "high": 103.15,
+    "low": 56.36
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1336.7,
+  "engineer_weeks_at_40h": 1336.8,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.82,
-        "high": 97.38,
-        "low": 53.46
+        "base": 72.01,
+        "high": 97.63,
+        "low": 53.6
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 593,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 269,
-      "public_merged_pull_requests": 334,
-      "public_prs_with_work": 249,
+      "public_authored_pr_commits": 270,
+      "public_merged_pull_requests": 335,
+      "public_prs_with_work": 250,
       "repository_default_branch_commits": 593,
       "skilled_human_equivalent_hours": {
-        "base": 2585.66,
-        "high": 3505.58,
-        "low": 1924.43
+        "base": 2592.36,
+        "high": 3514.62,
+        "low": 1929.45
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1638,
   "owned_public_through_utc": "2026-12-18",
-  "public_accepted_merge_events": 4468,
-  "public_accepted_pull_requests": 4467,
+  "public_accepted_merge_events": 4469,
+  "public_accepted_pull_requests": 4468,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53466.64,
-    "high": 72606.88,
-    "low": 39671.88
+    "base": 53473.34,
+    "high": 72615.92,
+    "low": 39676.9
   },
   "updated_at_utc": "2026-12-18",
   "window": {
@@ -148137,6 +148137,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Preserve literal commands and diagnostics in Markdown proof reports",
       "url": "https://github.com/EL4CTEO/fast-anything/pull/240",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T20:43:19Z",
+      "evidence": {
+        "additions": 7,
+        "changed_files": 1,
+        "comments": 1,
+        "commits": 2,
+        "deletions": 2,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 6.7,
+        "high": 9.04,
+        "low": 5.02
+      },
+      "merged_at": "2026-12-18T02:14:29Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.7,
+          "high": 9.04,
+          "low": 5.02
+        }
+      },
+      "project": "crateosai/warehouse-twin",
+      "pull_request": 5,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Include Python generator setup in the live source quickstart",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/5",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
