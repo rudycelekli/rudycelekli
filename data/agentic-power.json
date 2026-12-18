@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 76.0,
-    "high": 103.21,
-    "low": 56.39
+    "base": 76.03,
+    "high": 103.24,
+    "low": 56.41
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1337.6,
+  "engineer_weeks_at_40h": 1338.1,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 72.89,
-        "high": 98.81,
-        "low": 54.25
+        "base": 73.42,
+        "high": 99.53,
+        "low": 54.65
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 593,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 274,
-      "public_merged_pull_requests": 339,
-      "public_prs_with_work": 254,
+      "public_authored_pr_commits": 277,
+      "public_merged_pull_requests": 341,
+      "public_prs_with_work": 256,
       "repository_default_branch_commits": 593,
       "skilled_human_equivalent_hours": {
-        "base": 2623.97,
-        "high": 3557.29,
-        "low": 1953.16
+        "base": 2643.01,
+        "high": 3582.99,
+        "low": 1967.43
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1638,
   "owned_public_through_utc": "2026-12-18",
-  "public_accepted_merge_events": 4473,
-  "public_accepted_pull_requests": 4472,
+  "public_accepted_merge_events": 4475,
+  "public_accepted_pull_requests": 4474,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53504.95,
-    "high": 72658.59,
-    "low": 39700.61
+    "base": 53523.99,
+    "high": 72684.29,
+    "low": 39714.88
   },
   "updated_at_utc": "2026-12-18",
   "window": {
@@ -148302,6 +148302,72 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Reject ambiguous boolean settings in scenario overlays",
       "url": "https://github.com/crateosai/warehouse-twin/pull/9",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T20:44:35Z",
+      "evidence": {
+        "additions": 46,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 4,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.75,
+        "high": 13.17,
+        "low": 7.31
+      },
+      "merged_at": "2026-12-18T04:03:31Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.75,
+          "high": 13.17,
+          "low": 7.31
+        }
+      },
+      "project": "crateosai/warehouse-twin",
+      "pull_request": 10,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Validate disruption kinds and times before generation",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/10",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "software_engineering",
+      "created_at": "2026-12-16T20:44:40Z",
+      "evidence": {
+        "additions": 33,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 4,
+        "deletions": 0,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 9.29,
+        "high": 12.53,
+        "low": 6.96
+      },
+      "merged_at": "2026-12-18T04:23:46Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 9.29,
+          "high": 12.53,
+          "low": 6.96
+        }
+      },
+      "project": "crateosai/warehouse-twin",
+      "pull_request": 11,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Reject invalid generator demand while preserving empty days",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/11",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
