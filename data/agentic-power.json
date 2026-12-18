@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 76.12,
-    "high": 103.37,
-    "low": 56.48
+    "base": 76.13,
+    "high": 103.38,
+    "low": 56.49
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1339.7,
+  "engineer_weeks_at_40h": 1339.9,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 75.17,
-        "high": 101.89,
-        "low": 55.97
+        "base": 75.42,
+        "high": 102.23,
+        "low": 56.15
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 593,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 284,
-      "public_merged_pull_requests": 348,
-      "public_prs_with_work": 263,
+      "public_authored_pr_commits": 285,
+      "public_merged_pull_requests": 349,
+      "public_prs_with_work": 264,
       "repository_default_branch_commits": 593,
       "skilled_human_equivalent_hours": {
-        "base": 2706.15,
-        "high": 3668.22,
-        "low": 2014.78
+        "base": 2715.09,
+        "high": 3680.29,
+        "low": 2021.49
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1638,
   "owned_public_through_utc": "2026-12-18",
-  "public_accepted_merge_events": 4482,
-  "public_accepted_pull_requests": 4481,
+  "public_accepted_merge_events": 4483,
+  "public_accepted_pull_requests": 4482,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53587.13,
-    "high": 72769.52,
-    "low": 39762.23
+    "base": 53596.07,
+    "high": 72781.59,
+    "low": 39768.94
   },
   "updated_at_utc": "2026-12-18",
   "window": {
@@ -148599,6 +148599,39 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "Preserve synthetic source identity in estimated routes",
       "url": "https://github.com/crateosai/warehouse-twin/pull/18",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "systems_engineering",
+      "created_at": "2026-12-16T20:45:17Z",
+      "evidence": {
+        "additions": 14,
+        "changed_files": 2,
+        "comments": 1,
+        "commits": 3,
+        "deletions": 1,
+        "reviews": 2
+      },
+      "heh": {
+        "base": 8.94,
+        "high": 12.07,
+        "low": 6.71
+      },
+      "merged_at": "2026-12-18T07:32:13Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 8.94,
+          "high": 12.07,
+          "low": 6.71
+        }
+      },
+      "project": "crateosai/warehouse-twin",
+      "pull_request": 19,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "Keep requested checkpoints within the replay memory budget",
+      "url": "https://github.com/crateosai/warehouse-twin/pull/19",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
