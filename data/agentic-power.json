@@ -1,8 +1,8 @@
 {
   "agentic_power_x": {
-    "base": 75.93,
-    "high": 103.11,
-    "low": 56.34
+    "base": 75.95,
+    "high": 103.14,
+    "low": 56.36
   },
   "aggregate_basis": "Modeled ratio for recorded work only; incomplete coverage is not an account-wide total.",
   "basis": "Authored-work monthly HEH divided by two assumed human-direction hours per elapsed day",
@@ -18,7 +18,7 @@
       "low": 14.0
     }
   },
-  "engineer_weeks_at_40h": 1340.1,
+  "engineer_weeks_at_40h": 1340.6,
   "excluded_owned_pr_overlap_commits": 0,
   "framework": {
     "author": "Dr. Mark Allen / HeroForge.AI",
@@ -398,9 +398,9 @@
     },
     {
       "agentic_power_x": {
-        "base": 71.69,
-        "high": 97.18,
-        "low": 53.38
+        "base": 72.18,
+        "high": 97.84,
+        "low": 53.75
       },
       "coverage_status": "partial",
       "creation_month_proxy_prs": 0,
@@ -418,14 +418,14 @@
       "owned_public_commits": 594,
       "owned_public_coverage": "complete",
       "partial_month": true,
-      "public_authored_pr_commits": 286,
-      "public_merged_pull_requests": 350,
-      "public_prs_with_work": 265,
+      "public_authored_pr_commits": 289,
+      "public_merged_pull_requests": 353,
+      "public_prs_with_work": 268,
       "repository_default_branch_commits": 594,
       "skilled_human_equivalent_hours": {
-        "base": 2724.25,
-        "high": 3692.68,
-        "low": 2028.34
+        "base": 2743.01,
+        "high": 3718.02,
+        "low": 2042.41
       }
     }
   ],
@@ -433,8 +433,8 @@
   "owned_private_through_utc": "2026-11-03",
   "owned_public_commits": 1639,
   "owned_public_through_utc": "2026-12-19",
-  "public_accepted_merge_events": 4484,
-  "public_accepted_pull_requests": 4483,
+  "public_accepted_merge_events": 4487,
+  "public_accepted_pull_requests": 4486,
   "public_prs_excluded_as_reused_implementation": [
     {
       "reason": "all identifiable implementation commits already credited to an earlier accepted PR",
@@ -447,9 +447,9 @@
   "schema_version": 3,
   "scope": "Accepted public upstream PRs plus attributed default-branch commits in accessible personally owned non-fork repositories",
   "skilled_human_equivalent_hours": {
-    "base": 53605.23,
-    "high": 72793.98,
-    "low": 39775.79
+    "base": 53623.99,
+    "high": 72819.32,
+    "low": 39789.86
   },
   "updated_at_utc": "2026-12-19",
   "window": {
@@ -148665,6 +148665,105 @@
       "reused_implementation_commit_entries_excluded": 0,
       "title": "fix(sdk-ts): measure dataset batch size in UTF-8 bytes",
       "url": "https://github.com/Gradiated/grad/pull/180",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T20:18:07Z",
+      "evidence": {
+        "additions": 6,
+        "changed_files": 1,
+        "comments": 0,
+        "commits": 3,
+        "deletions": 7,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 6.47,
+        "high": 8.74,
+        "low": 4.85
+      },
+      "merged_at": "2026-12-19T15:31:46Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.47,
+          "high": 8.74,
+          "low": 4.85
+        }
+      },
+      "project": "esconsulting-io/sugarbun",
+      "pull_request": 54,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "docs: align README status with the checked-out revision",
+      "url": "https://github.com/esconsulting-io/sugarbun/pull/54",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T20:20:15Z",
+      "evidence": {
+        "additions": 7,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 1,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 5.97,
+        "high": 8.06,
+        "low": 4.48
+      },
+      "merged_at": "2026-12-19T15:40:40Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 5.97,
+          "high": 8.06,
+          "low": 4.48
+        }
+      },
+      "project": "esconsulting-io/sugarbun",
+      "pull_request": 58,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(docs): ignore example-only anchors when validating links",
+      "url": "https://github.com/esconsulting-io/sugarbun/pull/58",
+      "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
+    },
+    {
+      "acceptance_basis": "merged pull request",
+      "accepted": true,
+      "category": "reliability_and_qe",
+      "created_at": "2026-12-16T20:23:07Z",
+      "evidence": {
+        "additions": 12,
+        "changed_files": 2,
+        "comments": 0,
+        "commits": 2,
+        "deletions": 1,
+        "reviews": 1
+      },
+      "heh": {
+        "base": 6.32,
+        "high": 8.54,
+        "low": 4.74
+      },
+      "merged_at": "2026-12-19T15:48:49Z",
+      "monthly_heh_allocation": {
+        "2026-12": {
+          "base": 6.32,
+          "high": 8.54,
+          "low": 4.74
+        }
+      },
+      "project": "esconsulting-io/sugarbun",
+      "pull_request": 63,
+      "reused_implementation_commit_entries_excluded": 0,
+      "title": "fix(docs): split URL fragments before decoding link paths",
+      "url": "https://github.com/esconsulting-io/sugarbun/pull/63",
       "work_timing_basis": "equal shares per newly credited attributed non-merge PR commit, grouped by UTC authored month"
     }
   ]
